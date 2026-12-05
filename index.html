@@ -346,6 +346,10 @@
   .evento-date { font-family: 'Oswald', sans-serif; font-size: 0.7rem; letter-spacing: 3px; color: var(--gold); text-transform: uppercase; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 6px; }
   .evento-title { font-family: 'Bebas Neue', sans-serif; font-size: 1.3rem; color: #fff; letter-spacing: 1px; margin-bottom: 0.5rem; }
   .evento-local { font-size: 0.8rem; color: var(--text-muted); display: flex; align-items: center; gap: 6px; }
+  .evento-badge { position: absolute; top: 12px; left: 12px; z-index: 5; background: var(--gold); color: var(--black); font-family: 'Bebas Neue', sans-serif; font-size: 0.72rem; letter-spacing: 2px; padding: 5px 13px; display: flex; align-items: center; gap: 5px; clip-path: polygon(0 0,calc(100% - 7px) 0,100% 7px,100% 100%,7px 100%,0 calc(100% - 7px)); }
+  .evento-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 1rem; }
+  .evento-tag { font-family: 'Oswald', sans-serif; font-size: 0.62rem; letter-spacing: 1.5px; color: var(--text-muted); border: 1px solid rgba(212,160,23,0.2); padding: 3px 9px; border-radius: 2px; display: flex; align-items: center; gap: 4px; }
+  .evento-tag .fa { color: var(--gold); font-size: 0.58rem; }
 
   /* CINTURÕES KAIO */
   #conquistas { background: var(--dark); }
@@ -1296,7 +1300,7 @@
     </div>
     <div class="footer-copy">
       <i aria-hidden="true" class="fa-regular fa-copyright"></i> André Sagat Muaythai GYM · Todos os direitos reservados<br>
-      <span style="color:var(--gold-dark);font-size:.7rem;"><i aria-hidden="true" class="fa-solid fa-certificate"></i> Filiado à CBMT / BT</span>
+      <span style="color:#A67B12;font-size:.7rem;"><i aria-hidden="true" class="fa-solid fa-certificate"></i> Filiado à CBMT / BT</span>
     </div>
     <div class="footer-cbmt">
       <img loading="lazy" src="assets/CBMTBT.png" alt="CBMT BT">
@@ -1367,7 +1371,7 @@
         secEventos.style.display = 'none';
         if (navEventosItem) navEventosItem.hidden = true;
       } else {
-        secEventos.style.display = '';
+        secEventos.style.display = 'block';
         if (navEventosItem) navEventosItem.hidden = false;
         slider.innerHTML = eventos.map(p => {
           const isFight = !!p.isFight;
@@ -1401,7 +1405,7 @@
     const gridNov = document.getElementById('novidadesGrid');
     if (secNov && gridNov) {
       if (novidades.length > 0) {
-        secNov.style.display = '';
+        secNov.style.display = 'block';
         gridNov.innerHTML = novidades.slice(0,3).map(p => {
           const imgHtml = p.image
             ? `<img src="${escapeHtml(p.image)}" class="novidade-img" alt="${escapeHtml(p.title)}" loading="lazy">`
