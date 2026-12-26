@@ -1,0 +1,118 @@
+{
+  "vigencia": "2027-01-11",
+  "planos": [
+    {
+      "id": "kids",
+      "icone": "fa-child-reaching",
+      "nome": "KIDS",
+      "publico": "8 a 11 anos · formação",
+      "dias": "Terça e quinta",
+      "horarios": ["Manhã · 09h – 10h", "Tarde · 16h – 17h"],
+      "preco": 110,
+      "destaque": "Mais Popular",
+      "form": {
+        "nome": "Kids",
+        "descricao": "8 a 11 anos · terça e quinta",
+        "mensagem": "Kids (8 a 11 anos) — Terça e quinta"
+      }
+    },
+    {
+      "id": "futuro-campeao",
+      "icone": "fa-medal",
+      "nome": "FUTURO CAMPEÃO",
+      "publico": "12 a 15 anos · formação",
+      "dias": "Seg., quarta e sexta",
+      "horarios": ["Manhã · 09h – 10h", "Tarde · 16h – 17h"],
+      "preco": 120,
+      "form": {
+        "nome": "Futuro Campeão",
+        "descricao": "12 a 15 anos · seg., quarta e sexta",
+        "mensagem": "Futuro Campeão (12 a 15 anos) — Segunda, quarta e sexta"
+      }
+    },
+    {
+      "id": "thai-talents",
+      "icone": "fa-hand-fist",
+      "nome": "THAI TALENTS",
+      "publico": "16 anos ou mais · turmas coletivas",
+      "dias": "Seg., quarta e sexta",
+      "horarios": ["Manhã · 07h – 08h", "Manhã · 08h – 09h", "Noite · 19h30 – 20h30", "Noite · 20h30 – 21h30"],
+      "preco": 140,
+      "form": {
+        "nome": "Thai Talents",
+        "descricao": "16 anos ou mais · seg., quarta e sexta",
+        "mensagem": "Thai Talents (16 anos ou mais) — Segunda, quarta e sexta"
+      }
+    },
+    {
+      "id": "alternativo",
+      "icone": "fa-cloud-sun",
+      "nome": "ALTERNATIVO",
+      "publico": "Todos",
+      "dias": "Seg., quarta e sexta",
+      "horarios": ["Tarde · 15h – 16h"],
+      "preco": 140,
+      "form": {
+        "nome": "Alternativo",
+        "descricao": "Todos · 15h às 16h · seg., quarta e sexta",
+        "mensagem": "Alternativo (15h às 16h) — Segunda, quarta e sexta"
+      }
+    },
+    {
+      "id": "thai-competition",
+      "icone": "fa-trophy",
+      "nome": "THAI COMPETITION",
+      "publico": "Avançados e atletas",
+      "dias": "Segunda a sexta",
+      "horarios": ["Manhã · início às 10h", "Tarde · início às 17h30", "Sem término fixo"],
+      "preco": 150,
+      "form": {
+        "nome": "Thai Competition",
+        "descricao": "Avançados e atletas · segunda a sexta",
+        "mensagem": "Thai Competition (avançados e atletas) — Segunda a sexta"
+      }
+    },
+    {
+      "id": "boxe",
+      "icone": "fa-bolt",
+      "nome": "BOXE",
+      "publico": "Prof. Caique Franco",
+      "dias": "Terça e quinta",
+      "horarios": ["Manhã · 07h30 – 08h30", "Noite · 19h30 – 20h30"],
+      "preco": 110,
+      "form": {
+        "nome": "Boxe",
+        "descricao": "Prof. Caique Franco · terça e quinta",
+        "mensagem": "Boxe (Prof. Caique Franco) — Terça e quinta"
+      }
+    },
+    {
+      "id": "combo",
+      "icone": "fa-layer-group",
+      "nome": "COMBO",
+      "publico": "Boxe + Muay Thai",
+      "dias": "Conforme a modalidade",
+      "horarios": ["Horários regulares de cada modalidade"],
+      "preco": 190,
+      "form": {
+        "nome": "Combo Boxe + Muay Thai",
+        "descricao": "Horários regulares de cada modalidade",
+        "mensagem": "Combo Boxe + Muay Thai"
+      }
+    },
+    {
+      "id": "funcional",
+      "icone": "fa-person-running",
+      "nome": "FUNCIONAL",
+      "publico": null,
+      "dias": "Seg. e Sexta",
+      "horarios": ["17:30 – 18:30"],
+      "preco": 60,
+      "form": {
+        "nome": "Treino Funcional",
+        "descricao": "Segundas e Sextas, 17h30–18h30",
+        "mensagem": "Treino Funcional — Seg. e Sex."
+      }
+    }
+  ]
+}

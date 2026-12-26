@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>André Sagat Muaythai GYM — Academia de Muay Thai em São Paulo</title>
-<meta name="description" content="Academia de Muay Thai em São Paulo com mais de 10 anos de tradição. Aulas de Muay Thai e Boxe para adultos, crianças e adolescentes, e treino funcional. Grade 2027 a partir de 11/01. Matricule-se e faça uma aula experimental grátis.">
+<meta name="description" content="Academia de Muay Thai e Boxe em São Paulo (Cangaíba), com mais de 10 anos de tradição. Turmas Kids, adolescentes e adultos. Aula experimental grátis. Grade 2027.">
 <meta name="keywords" content="muay thai, academia de muay thai, muay thai são paulo, muay thai kids, andré sagat, treino funcional, luta">
 <meta name="author" content="André Sagat Muaythai GYM">
 <meta name="robots" content="index, follow">
@@ -24,6 +24,28 @@
 <meta name="twitter:description" content="Academia de Muay Thai em São Paulo com mais de 10 anos de tradição. Aula experimental grátis.">
 <meta name="twitter:image" content="https://andrelcezar.github.io/andresagat/assets/logo.sagat.png">
 <link rel="icon" type="image/png" href="assets/logo.sagat.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ExerciseGym",
+  "name": "André Sagat Muaythai GYM",
+  "description": "Academia de Muay Thai e Boxe em São Paulo, com turmas Kids, adolescentes, adultos e competição.",
+  "url": "https://andrelcezar.github.io/andresagat/",
+  "image": "https://andrelcezar.github.io/andresagat/assets/logo.sagat.png",
+  "telephone": "+55 11 96605-8202",
+  "email": "studiodemuaythai@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Avenida Cangaíba, 4530",
+    "addressLocality": "São Paulo",
+    "addressRegion": "SP",
+    "addressCountry": "BR"
+  },
+  "sameAs": [
+    "https://instagram.com/emt.andresagat"
+  ]
+}
+</script>
 <link rel="apple-touch-icon" href="assets/logo.sagat.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -65,7 +87,7 @@
     --dark2: #1a1a1a;
     --dark3: #222222;
     --text: #e8e0d0;
-    --text-muted: #888880;
+    --text-muted: #9c9c94;
   }
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html { scroll-behavior: smooth; }
@@ -84,7 +106,7 @@
     transition: border-color 0.3s;
   }
   .nav-logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
-  .nav-logo img { height: 44px; filter: drop-shadow(0 0 8px rgba(212,160,23,0.4)); }
+  .nav-logo img { width: auto; height: 44px; filter: drop-shadow(0 0 8px rgba(212,160,23,0.4)); }
   .nav-brand { font-family: 'Bebas Neue', sans-serif; font-size: 1.4rem; color: var(--gold); letter-spacing: 2px; line-height: 1.1; }
   .nav-brand span { display: block; font-size: 0.7rem; letter-spacing: 4px; color: var(--text-muted); font-family: 'Oswald', sans-serif; font-weight: 300; }
   .nav-links { display: flex; gap: 1.8rem; list-style: none; }
@@ -206,6 +228,18 @@
   .horario-times li { font-family: 'Oswald', sans-serif; font-size: 1.05rem; color: var(--text); padding: 6px 0; border-bottom: 1px solid rgba(255,255,255,0.05); letter-spacing: 1px; display: flex; align-items: center; gap: 8px; }
   .horario-times li .fa-chevron-right { color: var(--gold); font-size: 0.65rem; }
   .horario-times li:last-child { border-bottom: none; }
+  .horario-title { font-weight: 400; }
+  .plano-card { display: flex; flex-direction: column; }
+  .plano-card.featured { border-color: var(--gold); }
+  .plano-card .featured-badge { z-index: 1; }
+  .plano-foot { margin-top: auto; padding-top: 1.25rem; display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; border-top: 1px solid rgba(255,255,255,0.06); }
+  .plano-card .horario-note { margin-bottom: 1.25rem; }
+  .plano-price { font-family: 'Bebas Neue', sans-serif; font-size: 2rem; line-height: 1; color: var(--gold); letter-spacing: 1px; white-space: nowrap; }
+  .plano-price .currency { font-size: 1rem; font-family: 'Oswald', sans-serif; font-weight: 400; }
+  .plano-price small { font-family: 'Inter', sans-serif; font-size: 0.72rem; letter-spacing: 0; color: var(--text-muted); margin-left: 3px; }
+  .plano-cta { font-family: 'Oswald', sans-serif; font-size: 0.78rem; font-weight: 500; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); border: 1px solid var(--gold); border-radius: 3px; padding: 8px 12px; text-decoration: none; transition: all 0.25s; }
+  .plano-cta:hover, .plano-cta:focus-visible { background: var(--gold); color: var(--black); }
+  .pricing-extras { margin-top: 2rem; }
   .horario-sub { font-size: 0.8rem; color: var(--text-muted); margin: -0.6rem 0 1rem; line-height: 1.35; }
   .horarios-intro { color: var(--text-muted); margin-top: 1rem; font-size: .95rem; }
   .horarios-info { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; margin-top: 2rem; }
@@ -233,23 +267,8 @@
   .modality-card:hover .modality-border { border-color: var(--gold); }
 
   /* PRICING */
-  #pricing { background: var(--black); }
-  .pricing-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem; margin-bottom: 1.5rem; }
-  .pricing-card { background: var(--dark2); border: 1px solid rgba(212,160,23,0.15); border-radius: 4px; overflow: hidden; transition: all 0.3s; }
-  .pricing-card:hover { border-color: rgba(212,160,23,0.5); transform: translateY(-4px); }
-  .pricing-card.featured { border-color: var(--gold); border-width: 2px; }
-  .pricing-card-header { background: var(--dark3); padding: 1.5rem; border-bottom: 1px solid rgba(212,160,23,0.1); position: relative; }
-  .pricing-card.featured .pricing-card-header { background: linear-gradient(135deg, rgba(212,160,23,0.15), rgba(212,160,23,0.05)); }
   .featured-badge { position: absolute; top:0; right:0; background: var(--gold); color: var(--black); font-family: 'Oswald', sans-serif; font-size: 0.65rem; letter-spacing: 2px; padding: 4px 12px; font-weight: 600; text-transform: uppercase; display: flex; align-items: center; gap: 4px; }
-  .pricing-type { font-family: 'Oswald', sans-serif; font-size: 0.72rem; letter-spacing: 3px; color: var(--gold); text-transform: uppercase; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 6px; }
-  .pricing-name { font-family: 'Bebas Neue', sans-serif; font-size: 1.5rem; color: #fff; letter-spacing: 1px; }
-  .pricing-card-body { padding: 1.5rem; }
-  .price-row { display: flex; align-items: baseline; justify-content: space-between; padding: 0.75rem 0; border-bottom: 1px solid rgba(255,255,255,0.05); }
-  .price-row:last-child { border-bottom: none; }
-  .price-label { font-size: 0.85rem; color: var(--text-muted); line-height: 1.3; flex: 1; display: flex; align-items: center; gap: 6px; }
   .price-label .fa, .price-label .fas { color: var(--gold); font-size: 0.75rem; flex-shrink: 0; }
-  .price-value { font-family: 'Bebas Neue', sans-serif; font-size: 1.6rem; color: var(--gold); letter-spacing: 1px; white-space: nowrap; margin-left: 1rem; }
-  .price-value .currency { font-size: 1rem; font-family: 'Oswald', sans-serif; font-weight: 400; }
   .pricing-extras { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; padding: 2rem; background: var(--dark2); border: 1px solid rgba(212,160,23,0.15); border-radius: 4px; }
   .extra-item { display: flex; align-items: center; gap: 12px; padding: 1rem; background: var(--dark3); border-radius: 3px; border: 1px solid rgba(212,160,23,0.1); }
   .extra-item .ei-icon { font-size: 1.3rem; color: var(--gold); width: 26px; text-align: center; }
@@ -323,7 +342,7 @@
     border: 1px solid rgba(212,160,23,0.25); border-radius: 8px; padding: 3rem;
   }
   .kaio-photo-wrap { position: relative; }
-  .kaio-photo-wrap img { width: 100%; border-radius: 6px; filter: grayscale(10%) contrast(1.05); display: block; }
+  .kaio-photo-wrap img { width: 100%; height: auto; border-radius: 6px; filter: grayscale(10%) contrast(1.05); display: block; }
   .kaio-photo-badge {
     position: absolute; bottom: -14px; left: 50%; transform: translateX(-50%);
     background: var(--gold); color: var(--black); font-family: 'Bebas Neue', sans-serif;
@@ -423,18 +442,20 @@
   footer { background: var(--dark); border-top: 1px solid rgba(212,160,23,0.15); padding: 3rem 2rem; }
   .footer-inner { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem; }
   .footer-brand { display: flex; align-items: center; gap: 12px; }
-  .footer-brand img { height: 48px; filter: drop-shadow(0 0 8px rgba(212,160,23,0.3)); }
+  .footer-brand img { width: auto; height: 48px; filter: drop-shadow(0 0 8px rgba(212,160,23,0.3)); }
   .footer-brand-name { font-family: 'Bebas Neue', sans-serif; font-size: 1.2rem; color: var(--gold); letter-spacing: 2px; }
   .footer-brand-sub { font-size: 0.7rem; color: var(--text-muted); font-family: 'Oswald', sans-serif; letter-spacing: 3px; }
   .footer-copy { color: var(--text-muted); font-size: 0.8rem; text-align: center; line-height: 1.7; }
   .footer-cbmt { display: flex; align-items: center; gap: 8px; }
-  .footer-cbmt img { height: 36px; opacity: 0.6; }
+  .footer-cbmt img { width: auto; height: 36px; opacity: 0.6; }
   .footer-cbmt span { font-size: 0.75rem; color: var(--text-muted); }
   .stripe { height: 3px; background: linear-gradient(90deg, transparent, var(--gold), transparent); opacity: 0.4; }
 
   /* SCROLL TOP */
   .scroll-top { position: fixed; bottom: 2rem; right: 2rem; width: 46px; height: 46px; background: var(--gold); color: var(--black); border: none; cursor: pointer; font-size: 1rem; display: flex; align-items: center; justify-content: center; z-index: 999; opacity: 0; transition: opacity 0.3s; clip-path: polygon(0 10px,10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%); }
   .scroll-top.visible { opacity: 1; }
+  .wa-float { position: fixed; right: 1.5rem; bottom: 5.5rem; width: 54px; height: 54px; border-radius: 50%; background: #25D366; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.9rem; text-decoration: none; z-index: 998; box-shadow: 0 6px 20px rgba(0,0,0,0.45); transition: transform 0.25s, box-shadow 0.25s; }
+  .wa-float:hover, .wa-float:focus-visible { transform: scale(1.08); box-shadow: 0 8px 26px rgba(37,211,102,0.45); }
   .scroll-top:hover { background: var(--gold-light); }
 
   /* ANIMATIONS */
@@ -447,9 +468,8 @@
     .horarios-info { grid-template-columns: 1fr; }
     .team-grid-masters { grid-template-columns: 1fr 1fr; }
     .team-grid-athletes { grid-template-columns: repeat(2, 1fr); }
-    .pricing-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
-  @media (max-width: 640px) { .pricing-grid, .horarios-grid { grid-template-columns: 1fr; } }
+  @media (max-width: 640px) { .horarios-grid { grid-template-columns: 1fr; } }
   @media (max-width: 960px) {
     .nav-links { display: none; }
     .hamburger { display: flex; }
@@ -566,7 +586,7 @@
 <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
 <nav id="navbar" aria-label="Navegação principal">
   <a href="#home" class="nav-logo">
-    <img src="assets/logo-sagat.webp" alt="André Sagat Logo">
+    <img src="assets/logo-sagat.webp" alt="André Sagat Logo" width="500" height="500">
     <div class="nav-brand">
       André Sagat
       <span>Muaythai Gym</span>
@@ -574,9 +594,8 @@
   </a>
   <ul class="nav-links" id="navLinks">
     <li><a href="#about">Sobre</a></li>
-    <li><a href="#horarios">Horários</a></li>
     <li><a href="#modalities">Modalidades</a></li>
-    <li><a href="#pricing">Planos</a></li>
+    <li><a href="#horarios">Horários e Planos</a></li>
     <li><a href="#team">Equipe</a></li>
     <li><a href="#kaio">Vaquinha</a></li>
     <li id="navEventosItem" hidden><a href="#eventos">Eventos</a></li>
@@ -689,39 +708,89 @@
   </div>
 </section>
  
-<!-- HORÁRIOS -->
+<!-- MODALIDADES -->
+<section id="modalities">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label"><i aria-hidden="true" class="fa-solid fa-hand-fist"></i> &nbsp;O Que Oferecemos</span>
+      <h2 class="section-title">NOSSAS <span class="gold">MODALIDADES</span></h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="modalities-grid">
+      <div class="modality-card fade-in">
+        <img loading="lazy" src="assets/modalidade-adulto.jpg" alt="Muay Thai Adulto" width="596" height="796">
+        <div class="modality-overlay">
+          <span class="modality-tag"><i aria-hidden="true" class="fa-solid fa-hand-fist"></i> Arte Marcial</span>
+          <h3 class="modality-name">MUAY THAI ADULTO</h3>
+          <p class="modality-desc">Treinos para condicionamento, técnica e luta. Turmas Thai Talents (16 anos ou mais), Alternativo e Thai Competition para avançados e atletas.</p>
+        </div>
+        <div class="modality-border"></div>
+      </div>
+      <div class="modality-card fade-in">
+        <img loading="lazy" src="assets/modalidade-kids.jpg" alt="Muay Thai Kids" width="596" height="796">
+        <div class="modality-overlay">
+          <span class="modality-tag"><i aria-hidden="true" class="fa-solid fa-child-reaching"></i> Formação · 8 a 15 Anos</span>
+          <h3 class="modality-name">MUAY THAI KIDS</h3>
+          <p class="modality-desc">Turmas Kids (8 a 11 anos) e Futuro Campeão (12 a 15 anos), separadas por idade, com foco em disciplina, coordenação e evolução.</p>
+        </div>
+        <div class="modality-border"></div>
+      </div>
+      <div class="modality-card fade-in">
+        <img loading="lazy" src="assets/modalidade-personal.jpg" alt="Personal Fight" width="596" height="796">
+        <div class="modality-overlay">
+          <span class="modality-tag"><i aria-hidden="true" class="fa-solid fa-user-gear"></i> Exclusivo</span>
+          <h3 class="modality-name">PERSONAL FIGHT</h3>
+          <p class="modality-desc">Aulas personalizadas com atenção individual, foco em seus objetivos e evolução acelerada.</p>
+        </div>
+        <div class="modality-border"></div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- HORÁRIOS E PLANOS -->
 <section id="horarios">
   <div class="container">
     <div class="section-header">
       <span class="section-label"><i aria-hidden="true" class="fa-solid fa-clock"></i> &nbsp;Grade de Aulas 2027</span>
-      <h2 class="section-title">HORÁRIOS DE <span class="gold">TREINO</span></h2>
+      <h2 class="section-title">HORÁRIOS E <span class="gold">PLANOS</span></h2>
       <div class="section-divider"></div>
-      <p class="horarios-intro">Nova organização das turmas a partir de 11 de janeiro de 2027. Aulas regulares de Muay Thai e Boxe com 1 hora de duração.</p>
+      <p class="horarios-intro">Nova organização das turmas e das mensalidades a partir de 11 de janeiro de 2027. Aulas regulares de Muay Thai e Boxe com 1 hora de duração.</p>
     </div>
     <div class="horarios-grid">
-      <div class="horario-card fade-in">
+<!-- PLANOS:GRID:START -->
+      <article class="horario-card plano-card featured fade-in" id="plano-kids">
+        <div class="featured-badge"><i aria-hidden="true" class="fa-solid fa-star"></i> Mais Popular</div>
         <div class="horario-icon"><i aria-hidden="true" class="fa-solid fa-child-reaching"></i></div>
-        <div class="horario-title">KIDS</div>
+        <h3 class="horario-title">KIDS</h3>
         <p class="horario-sub">8 a 11 anos · formação</p>
         <ul class="horario-times">
           <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>Manhã · 09h – 10h</li>
           <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>Tarde · 16h – 17h</li>
         </ul>
         <p class="horario-note"><i aria-hidden="true" class="fa-solid fa-calendar-days"></i>Terça e quinta</p>
-      </div>
-      <div class="horario-card fade-in">
+        <div class="plano-foot">
+          <div class="plano-price"><span class="currency">R$</span> 110<small>/mês</small></div>
+          <a class="plano-cta" href="#matricula" data-plano="kids" aria-label="Quero este plano: Kids">Quero este plano</a>
+        </div>
+      </article>
+      <article class="horario-card plano-card fade-in" id="plano-futuro-campeao">
         <div class="horario-icon"><i aria-hidden="true" class="fa-solid fa-medal"></i></div>
-        <div class="horario-title">FUTURO CAMPEÃO</div>
+        <h3 class="horario-title">FUTURO CAMPEÃO</h3>
         <p class="horario-sub">12 a 15 anos · formação</p>
         <ul class="horario-times">
           <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>Manhã · 09h – 10h</li>
           <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>Tarde · 16h – 17h</li>
         </ul>
         <p class="horario-note"><i aria-hidden="true" class="fa-solid fa-calendar-days"></i>Seg., quarta e sexta</p>
-      </div>
-      <div class="horario-card fade-in">
+        <div class="plano-foot">
+          <div class="plano-price"><span class="currency">R$</span> 120<small>/mês</small></div>
+          <a class="plano-cta" href="#matricula" data-plano="futuro-campeao" aria-label="Quero este plano: Futuro Campeão">Quero este plano</a>
+        </div>
+      </article>
+      <article class="horario-card plano-card fade-in" id="plano-thai-talents">
         <div class="horario-icon"><i aria-hidden="true" class="fa-solid fa-hand-fist"></i></div>
-        <div class="horario-title">THAI TALENTS</div>
+        <h3 class="horario-title">THAI TALENTS</h3>
         <p class="horario-sub">16 anos ou mais · turmas coletivas</p>
         <ul class="horario-times">
           <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>Manhã · 07h – 08h</li>
@@ -730,19 +799,27 @@
           <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>Noite · 20h30 – 21h30</li>
         </ul>
         <p class="horario-note"><i aria-hidden="true" class="fa-solid fa-calendar-days"></i>Seg., quarta e sexta</p>
-      </div>
-      <div class="horario-card fade-in">
+        <div class="plano-foot">
+          <div class="plano-price"><span class="currency">R$</span> 140<small>/mês</small></div>
+          <a class="plano-cta" href="#matricula" data-plano="thai-talents" aria-label="Quero este plano: Thai Talents">Quero este plano</a>
+        </div>
+      </article>
+      <article class="horario-card plano-card fade-in" id="plano-alternativo">
         <div class="horario-icon"><i aria-hidden="true" class="fa-solid fa-cloud-sun"></i></div>
-        <div class="horario-title">ALTERNATIVO</div>
+        <h3 class="horario-title">ALTERNATIVO</h3>
         <p class="horario-sub">Todos</p>
         <ul class="horario-times">
           <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>Tarde · 15h – 16h</li>
         </ul>
         <p class="horario-note"><i aria-hidden="true" class="fa-solid fa-calendar-days"></i>Seg., quarta e sexta</p>
-      </div>
-      <div class="horario-card fade-in">
+        <div class="plano-foot">
+          <div class="plano-price"><span class="currency">R$</span> 140<small>/mês</small></div>
+          <a class="plano-cta" href="#matricula" data-plano="alternativo" aria-label="Quero este plano: Alternativo">Quero este plano</a>
+        </div>
+      </article>
+      <article class="horario-card plano-card fade-in" id="plano-thai-competition">
         <div class="horario-icon"><i aria-hidden="true" class="fa-solid fa-trophy"></i></div>
-        <div class="horario-title">THAI COMPETITION</div>
+        <h3 class="horario-title">THAI COMPETITION</h3>
         <p class="horario-sub">Avançados e atletas</p>
         <ul class="horario-times">
           <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>Manhã · início às 10h</li>
@@ -750,34 +827,51 @@
           <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>Sem término fixo</li>
         </ul>
         <p class="horario-note"><i aria-hidden="true" class="fa-solid fa-calendar-days"></i>Segunda a sexta</p>
-      </div>
-      <div class="horario-card fade-in">
+        <div class="plano-foot">
+          <div class="plano-price"><span class="currency">R$</span> 150<small>/mês</small></div>
+          <a class="plano-cta" href="#matricula" data-plano="thai-competition" aria-label="Quero este plano: Thai Competition">Quero este plano</a>
+        </div>
+      </article>
+      <article class="horario-card plano-card fade-in" id="plano-boxe">
         <div class="horario-icon"><i aria-hidden="true" class="fa-solid fa-bolt"></i></div>
-        <div class="horario-title">BOXE</div>
+        <h3 class="horario-title">BOXE</h3>
         <p class="horario-sub">Prof. Caique Franco</p>
         <ul class="horario-times">
           <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>Manhã · 07h30 – 08h30</li>
           <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>Noite · 19h30 – 20h30</li>
         </ul>
         <p class="horario-note"><i aria-hidden="true" class="fa-solid fa-calendar-days"></i>Terça e quinta</p>
-      </div>
-      <div class="horario-card fade-in">
+        <div class="plano-foot">
+          <div class="plano-price"><span class="currency">R$</span> 110<small>/mês</small></div>
+          <a class="plano-cta" href="#matricula" data-plano="boxe" aria-label="Quero este plano: Boxe">Quero este plano</a>
+        </div>
+      </article>
+      <article class="horario-card plano-card fade-in" id="plano-combo">
         <div class="horario-icon"><i aria-hidden="true" class="fa-solid fa-layer-group"></i></div>
-        <div class="horario-title">COMBO</div>
+        <h3 class="horario-title">COMBO</h3>
         <p class="horario-sub">Boxe + Muay Thai</p>
         <ul class="horario-times">
           <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>Horários regulares de cada modalidade</li>
         </ul>
         <p class="horario-note"><i aria-hidden="true" class="fa-solid fa-calendar-days"></i>Conforme a modalidade</p>
-      </div>
-      <div class="horario-card fade-in">
+        <div class="plano-foot">
+          <div class="plano-price"><span class="currency">R$</span> 190<small>/mês</small></div>
+          <a class="plano-cta" href="#matricula" data-plano="combo" aria-label="Quero este plano: Combo Boxe + Muay Thai">Quero este plano</a>
+        </div>
+      </article>
+      <article class="horario-card plano-card fade-in" id="plano-funcional">
         <div class="horario-icon"><i aria-hidden="true" class="fa-solid fa-person-running"></i></div>
-        <div class="horario-title">FUNCIONAL</div>
+        <h3 class="horario-title">FUNCIONAL</h3>
         <ul class="horario-times">
           <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>17:30 – 18:30</li>
         </ul>
         <p class="horario-note"><i aria-hidden="true" class="fa-solid fa-calendar-days"></i>Seg. e Sexta</p>
-      </div>
+        <div class="plano-foot">
+          <div class="plano-price"><span class="currency">R$</span> 60<small>/mês</small></div>
+          <a class="plano-cta" href="#matricula" data-plano="funcional" aria-label="Quero este plano: Treino Funcional">Quero este plano</a>
+        </div>
+      </article>
+<!-- PLANOS:GRID:END -->
     </div>
     <div class="horarios-info fade-in">
       <div class="info-callout">
@@ -797,126 +891,7 @@
         </ol>
       </div>
     </div>
-  </div>
-</section>
- 
-<!-- MODALIDADES -->
-<section id="modalities">
-  <div class="container">
-    <div class="section-header">
-      <span class="section-label"><i aria-hidden="true" class="fa-solid fa-hand-fist"></i> &nbsp;O Que Oferecemos</span>
-      <h2 class="section-title">NOSSAS <span class="gold">MODALIDADES</span></h2>
-      <div class="section-divider"></div>
-    </div>
-    <div class="modalities-grid">
-      <div class="modality-card fade-in">
-        <img loading="lazy" src="assets/modalidade-adulto.jpg" alt="Muay Thai Adulto">
-        <div class="modality-overlay">
-          <span class="modality-tag"><i aria-hidden="true" class="fa-solid fa-hand-fist"></i> Arte Marcial</span>
-          <h3 class="modality-name">MUAY THAI ADULTO</h3>
-          <p class="modality-desc">Treinos para condicionamento, técnica e luta. Turmas Thai Talents (16 anos ou mais), Alternativo e Thai Competition para avançados e atletas.</p>
-        </div>
-        <div class="modality-border"></div>
-      </div>
-      <div class="modality-card fade-in">
-        <img loading="lazy" src="assets/modalidade-kids.jpg" alt="Muay Thai Kids">
-        <div class="modality-overlay">
-          <span class="modality-tag"><i aria-hidden="true" class="fa-solid fa-child-reaching"></i> Formação · 8 a 15 Anos</span>
-          <h3 class="modality-name">MUAY THAI KIDS</h3>
-          <p class="modality-desc">Turmas Kids (8 a 11 anos) e Futuro Campeão (12 a 15 anos), separadas por idade, com foco em disciplina, coordenação e evolução.</p>
-        </div>
-        <div class="modality-border"></div>
-      </div>
-      <div class="modality-card fade-in">
-        <img loading="lazy" src="assets/modalidade-personal.jpg" alt="Personal Fight">
-        <div class="modality-overlay">
-          <span class="modality-tag"><i aria-hidden="true" class="fa-solid fa-user-gear"></i> Exclusivo</span>
-          <h3 class="modality-name">PERSONAL FIGHT</h3>
-          <p class="modality-desc">Aulas personalizadas com atenção individual, foco em seus objetivos e evolução acelerada.</p>
-        </div>
-        <div class="modality-border"></div>
-      </div>
-    </div>
-  </div>
-</section>
- 
-<!-- PRICING -->
-<section id="pricing">
-  <div class="container">
-    <div class="section-header">
-      <span class="section-label"><i aria-hidden="true" class="fa-solid fa-tag"></i> &nbsp;Investimento</span>
-      <h2 class="section-title">PLANOS E <span class="gold">VALORES</span></h2>
-      <div class="section-divider"></div>
-      <p style="color:var(--text-muted);margin-top:1rem;font-size:.95rem;">Valores de mensalidade a partir de 11/01/2027. Escolha o plano ideal para a sua rotina e matricule-se.</p>
-    </div>
-    <div class="pricing-grid">
-      <div class="pricing-card featured fade-in">
-        <div class="pricing-card-header">
-          <div class="featured-badge"><i aria-hidden="true" class="fa-solid fa-star"></i> Mais Popular</div>
-          <div class="pricing-type"><i aria-hidden="true" class="fa-solid fa-child-reaching"></i> Formação</div>
-          <div class="pricing-name">KIDS E FUTURO CAMPEÃO</div>
-        </div>
-        <div class="pricing-card-body">
-          <div class="price-row">
-            <span class="price-label"><i aria-hidden="true" class="fa-solid fa-calendar-week"></i> Kids · 8 a 11 anos</span>
-            <span class="price-value"><span class="currency">R$</span> 110</span>
-          </div>
-          <div class="price-row">
-            <span class="price-label"><i aria-hidden="true" class="fa-solid fa-calendar-week"></i> Futuro Campeão · 12 a 15 anos</span>
-            <span class="price-value"><span class="currency">R$</span> 120</span>
-          </div>
-        </div>
-      </div>
-      <div class="pricing-card fade-in">
-        <div class="pricing-card-header">
-          <div class="pricing-type"><i aria-hidden="true" class="fa-solid fa-hand-fist"></i> Muay Thai</div>
-          <div class="pricing-name">ADULTO</div>
-        </div>
-        <div class="pricing-card-body">
-          <div class="price-row">
-            <span class="price-label"><i aria-hidden="true" class="fa-solid fa-calendar-week"></i> Thai Talents · 16 anos ou mais</span>
-            <span class="price-value"><span class="currency">R$</span> 140</span>
-          </div>
-          <div class="price-row">
-            <span class="price-label"><i aria-hidden="true" class="fa-solid fa-calendar-check"></i> Alternativo · todos, 15h às 16h</span>
-            <span class="price-value"><span class="currency">R$</span> 140</span>
-          </div>
-          <div class="price-row">
-            <span class="price-label"><i aria-hidden="true" class="fa-solid fa-trophy"></i> Thai Competition · avançados e atletas</span>
-            <span class="price-value"><span class="currency">R$</span> 150</span>
-          </div>
-        </div>
-      </div>
-      <div class="pricing-card fade-in">
-        <div class="pricing-card-header">
-          <div class="pricing-type"><i aria-hidden="true" class="fa-solid fa-bolt"></i> Boxe</div>
-          <div class="pricing-name">BOXE E COMBO</div>
-        </div>
-        <div class="pricing-card-body">
-          <div class="price-row">
-            <span class="price-label"><i aria-hidden="true" class="fa-solid fa-calendar-week"></i> Boxe · Prof. Caique Franco</span>
-            <span class="price-value"><span class="currency">R$</span> 110</span>
-          </div>
-          <div class="price-row">
-            <span class="price-label"><i aria-hidden="true" class="fa-solid fa-layer-group"></i> Combo Boxe + Muay Thai</span>
-            <span class="price-value"><span class="currency">R$</span> 190</span>
-          </div>
-        </div>
-      </div>
-      <div class="pricing-card fade-in">
-        <div class="pricing-card-header">
-          <div class="pricing-type"><i aria-hidden="true" class="fa-solid fa-person-running"></i> Fitness</div>
-          <div class="pricing-name">FUNCIONAL</div>
-        </div>
-        <div class="pricing-card-body">
-          <div class="price-row">
-            <span class="price-label"><i aria-hidden="true" class="fa-solid fa-calendar-days"></i> Seg. e Sexta</span>
-            <span class="price-value"><span class="currency">R$</span> 60</span>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="pricing-extras fade-in">
+    <div id="pricing" class="pricing-extras fade-in">
       <div class="extra-item">
         <div class="ei-icon"><i aria-hidden="true" class="fa-solid fa-file-signature"></i></div>
         <div>
@@ -964,7 +939,7 @@
 
         <div class="team-card master fade-in">
           <div class="tc-photo">
-            <img loading="lazy" src="assets/sagat.team.jpg" alt="André Sagat">
+            <img loading="lazy" src="assets/sagat.team.jpg" alt="André Sagat" width="294" height="358">
           </div>
           <span class="master-badge"><i aria-hidden="true" class="fa-solid fa-crown"></i> Fundador</span>
           <div class="tc-info">
@@ -975,7 +950,7 @@
 
         <div class="team-card master fade-in">
           <div class="tc-photo">
-            <img loading="lazy" src="assets/renata.team2.jpg" alt="Renata" style="object-position: top center;">
+            <img loading="lazy" src="assets/renata.team2.jpg" alt="Renata" style="object-position: top center;" width="355" height="430">
           </div>
           <span class="master-badge"><i aria-hidden="true" class="fa-solid fa-shield-halved"></i> Mestra</span>
           <div class="tc-info">
@@ -996,7 +971,7 @@
 
       <div class="team-card master fade-in">
           <div class="tc-photo">
-            <img src="assets/benja.team.jpg" alt="Benjamin" style="object-position: top center;" loading="lazy">
+            <img src="assets/benja.team.jpg" alt="Benjamin" style="object-position: top center;" loading="lazy" width="558" height="679">
           </div>
           <span class="master-badge"><i aria-hidden="true" class="fa-solid fa-shield-halved"></i> Atleta</span>
           <div class="tc-info">
@@ -1007,7 +982,7 @@
 
         <div class="team-card master fade-in">
           <div class="tc-photo">
-            <img src="assets/leo.team.jpg" alt="Leonardo" style="object-position: top center;" loading="lazy">
+            <img src="assets/leo.team.jpg" alt="Leonardo" style="object-position: top center;" loading="lazy" width="452" height="551">
           </div>
           <span class="master-badge"><i aria-hidden="true" class="fa-solid fa-shield-halved"></i> Atleta</span>
           <div class="tc-info">
@@ -1018,7 +993,7 @@
 
         <div class="team-card master fade-in">
           <div class="tc-photo">
-            <img src="assets/kaio.team.jpg" alt="Kaio Vinícius" style="object-position: top center;" loading="lazy">
+            <img src="assets/kaio.team.jpg" alt="Kaio Vinícius" style="object-position: top center;" loading="lazy" width="418" height="511">
           </div>
           <span class="master-badge"><i aria-hidden="true" class="fa-solid fa-crown"></i> Campeão Brasileiro</span>
           <div class="tc-info">
@@ -1029,7 +1004,7 @@
 
         <div class="team-card master fade-in">
           <div class="tc-photo">
-            <img src="assets/samira.team.jpg" alt="Samira" style="object-position: top center;" loading="lazy">
+            <img src="assets/samira.team.jpg" alt="Samira" style="object-position: top center;" loading="lazy" width="521" height="700">
           </div>
           <span class="master-badge"><i aria-hidden="true" class="fa-solid fa-shield-halved"></i> Atleta</span>
           <div class="tc-info">
@@ -1083,7 +1058,7 @@
     </div>
     <div class="kaio-grid fade-in">
       <div class="kaio-photo-wrap">
-        <img src="assets/kaio-vinicius.jpg" alt="Kaio Vinícius, atleta da André Sagat Muaythai GYM" loading="lazy">
+        <img src="assets/kaio-vinicius.jpg" alt="Kaio Vinícius, atleta da André Sagat Muaythai GYM" loading="lazy" width="377" height="565">
         <div class="kaio-photo-badge"><i aria-hidden="true" class="fa-solid fa-crown"></i> Campeão Brasileiro</div>
       </div>
       <div class="kaio-content">
@@ -1112,7 +1087,7 @@
     </div>
     <div class="belts-grid">
       <div class="belt-card fade-in">
-        <img class="belt-img" loading="lazy" src="assets/belt-grand-fight-champion.jpg" alt="Cinturão Grand Fight Champion, conquistado por Kaio Vinícius">
+        <img class="belt-img" loading="lazy" src="assets/belt-grand-fight-champion.jpg" alt="Cinturão Grand Fight Champion, conquistado por Kaio Vinícius" width="900" height="790">
         <div class="belt-content">
           <h3 class="belt-title">Grand Fight Champion</h3>
           <p class="belt-subtitle"><i aria-hidden="true" class="fa-solid fa-medal"></i> 5ª Edição Guaxupé</p>
@@ -1120,7 +1095,7 @@
         </div>
       </div>
       <div class="belt-card fade-in">
-        <img class="belt-img" loading="lazy" src="assets/belt-grand-fight-campeao.jpg" alt="Cinturão Grand Fight Campeão Muaythai-Boxe, conquistado por Kaio Vinícius">
+        <img class="belt-img" loading="lazy" src="assets/belt-grand-fight-campeao.jpg" alt="Cinturão Grand Fight Campeão Muaythai-Boxe, conquistado por Kaio Vinícius" width="900" height="679">
         <div class="belt-content">
           <h3 class="belt-title">Grand Fight Campeão</h3>
           <p class="belt-subtitle"><i aria-hidden="true" class="fa-solid fa-medal"></i> Muaythai · Boxe</p>
@@ -1128,7 +1103,7 @@
         </div>
       </div>
       <div class="belt-card fade-in">
-        <img class="belt-img" loading="lazy" src="assets/belt-alcateia-fight.jpg" alt="Cinturão Alcateia Fight Campeão, conquistado por Kaio Vinícius">
+        <img class="belt-img" loading="lazy" src="assets/belt-alcateia-fight.jpg" alt="Cinturão Alcateia Fight Campeão, conquistado por Kaio Vinícius" width="760" height="780">
         <div class="belt-content">
           <h3 class="belt-title">Alcateia Fight</h3>
           <p class="belt-subtitle"><i aria-hidden="true" class="fa-solid fa-medal"></i> Campeão</p>
@@ -1136,7 +1111,7 @@
         </div>
       </div>
       <div class="belt-card fade-in">
-        <img class="belt-img" loading="lazy" src="assets/belt-maia-fight.jpg" alt="Cinturão Maia Fight Muay Thai Campeão, conquistado por Kaio Vinícius">
+        <img class="belt-img" loading="lazy" src="assets/belt-maia-fight.jpg" alt="Cinturão Maia Fight Muay Thai Campeão, conquistado por Kaio Vinícius" width="610" height="360">
         <div class="belt-content">
           <h3 class="belt-title">Maia Fight Muay Thai</h3>
           <p class="belt-subtitle"><i aria-hidden="true" class="fa-solid fa-medal"></i> Campeão</p>
@@ -1186,18 +1161,18 @@
       <div class="section-divider"></div>
     </div>
     <div class="sponsors-grid">
-      <div class="sponsor-card"><img loading="lazy" src="assets/la-firma-bar.png" alt="La Firma Bar"></div>
+      <div class="sponsor-card"><img loading="lazy" src="assets/la-firma-bar.png" alt="La Firma Bar" width="500" height="179"></div>
       <div class="sponsor-card"><img loading="lazy" src="assets/rysen-eventos.png" width="500" height="223" alt="Rysen Eventos"></div>
       <div class="sponsor-card"><img loading="lazy" src="assets/sao-jorge-hamburgueria.png" width="400" height="447" alt="São Jorge Hamburgueria"></div>
-      <div class="sponsor-card"><img loading="lazy" src="assets/luciana-lima.png" alt="Luciana Lima Semijoias"></div>
-      <div class="sponsor-card"><img loading="lazy" src="assets/stammp-b.png" alt="Stammp B - Estamparia Personalizada"></div>
-      <div class="sponsor-card"><img loading="lazy" src="assets/maria-carvalho-perfumes.png" alt="Maria Carvalho Perfumes"></div>
-      <div class="sponsor-card"><img loading="lazy" src="assets/dream-cakes.png" alt="Dream Cake's - Doceria da Nath"></div>
-      <div class="sponsor-card"><img loading="lazy" src="assets/aurelinha-espeto.png" alt="Aurelinha Espeto"></div>
+      <div class="sponsor-card"><img loading="lazy" src="assets/luciana-lima.png" alt="Luciana Lima Semijoias" width="500" height="187"></div>
+      <div class="sponsor-card"><img loading="lazy" src="assets/stammp-b.png" alt="Stammp B - Estamparia Personalizada" width="500" height="315"></div>
+      <div class="sponsor-card"><img loading="lazy" src="assets/maria-carvalho-perfumes.png" alt="Maria Carvalho Perfumes" width="500" height="496"></div>
+      <div class="sponsor-card"><img loading="lazy" src="assets/dream-cakes.png" alt="Dream Cake's - Doceria da Nath" width="393" height="400"></div>
+      <div class="sponsor-card"><img loading="lazy" src="assets/aurelinha-espeto.png" alt="Aurelinha Espeto" width="500" height="500"></div>
       <div class="sponsor-card"><img class="sponsor-logo-light" loading="lazy" src="assets/caesp.webp" width="588" height="192" alt="CAESP — Caminhos do Esporte"></div>
-      <div class="sponsor-card"><img loading="lazy" src="assets/otica-organiza.png" alt="Ótica Organiza"></div>
-      <div class="sponsor-card"><img loading="lazy" src="assets/torres-barber.png" alt="Torres Barber & Co."></div>
-      <div class="sponsor-card"><img loading="lazy" src="assets/rampazos-salgados.png" alt="Rampazo's Salgados"></div>
+      <div class="sponsor-card"><img loading="lazy" src="assets/otica-organiza.png" alt="Ótica Organiza" width="500" height="106"></div>
+      <div class="sponsor-card"><img loading="lazy" src="assets/torres-barber.png" alt="Torres Barber & Co." width="400" height="385"></div>
+      <div class="sponsor-card"><img loading="lazy" src="assets/rampazos-salgados.png" alt="Rampazo's Salgados" width="450" height="267"></div>
     </div>
     <div class="supporters-box">
       <h3 class="supporters-title">Apoiadores individuais</h3>
@@ -1290,8 +1265,9 @@
                   <span class="plan-option-price free"><i aria-hidden="true" class="fa-solid fa-gift"></i> GRÁTIS</span>
                 </label>
 
+<!-- PLANOS:FORM:START -->
                 <label class="plan-option">
-                  <input type="radio" name="plano" value="Kids (8 a 11 anos) — Terça e quinta — R$ 110">
+                  <input type="radio" name="plano" data-id="kids" value="Kids (8 a 11 anos) — Terça e quinta — R$ 110">
                   <span class="plan-option-info">
                     <span class="plan-option-name">Kids</span>
                     <span class="plan-option-desc">8 a 11 anos · terça e quinta</span>
@@ -1300,7 +1276,7 @@
                 </label>
 
                 <label class="plan-option">
-                  <input type="radio" name="plano" value="Futuro Campeão (12 a 15 anos) — Segunda, quarta e sexta — R$ 120">
+                  <input type="radio" name="plano" data-id="futuro-campeao" value="Futuro Campeão (12 a 15 anos) — Segunda, quarta e sexta — R$ 120">
                   <span class="plan-option-info">
                     <span class="plan-option-name">Futuro Campeão</span>
                     <span class="plan-option-desc">12 a 15 anos · seg., quarta e sexta</span>
@@ -1309,7 +1285,7 @@
                 </label>
 
                 <label class="plan-option">
-                  <input type="radio" name="plano" value="Thai Talents (16 anos ou mais) — Segunda, quarta e sexta — R$ 140">
+                  <input type="radio" name="plano" data-id="thai-talents" value="Thai Talents (16 anos ou mais) — Segunda, quarta e sexta — R$ 140">
                   <span class="plan-option-info">
                     <span class="plan-option-name">Thai Talents</span>
                     <span class="plan-option-desc">16 anos ou mais · seg., quarta e sexta</span>
@@ -1318,7 +1294,7 @@
                 </label>
 
                 <label class="plan-option">
-                  <input type="radio" name="plano" value="Alternativo (15h às 16h) — Segunda, quarta e sexta — R$ 140">
+                  <input type="radio" name="plano" data-id="alternativo" value="Alternativo (15h às 16h) — Segunda, quarta e sexta — R$ 140">
                   <span class="plan-option-info">
                     <span class="plan-option-name">Alternativo</span>
                     <span class="plan-option-desc">Todos · 15h às 16h · seg., quarta e sexta</span>
@@ -1327,7 +1303,7 @@
                 </label>
 
                 <label class="plan-option">
-                  <input type="radio" name="plano" value="Thai Competition (avançados e atletas) — Segunda a sexta — R$ 150">
+                  <input type="radio" name="plano" data-id="thai-competition" value="Thai Competition (avançados e atletas) — Segunda a sexta — R$ 150">
                   <span class="plan-option-info">
                     <span class="plan-option-name">Thai Competition</span>
                     <span class="plan-option-desc">Avançados e atletas · segunda a sexta</span>
@@ -1336,7 +1312,7 @@
                 </label>
 
                 <label class="plan-option">
-                  <input type="radio" name="plano" value="Boxe (Prof. Caique Franco) — Terça e quinta — R$ 110">
+                  <input type="radio" name="plano" data-id="boxe" value="Boxe (Prof. Caique Franco) — Terça e quinta — R$ 110">
                   <span class="plan-option-info">
                     <span class="plan-option-name">Boxe</span>
                     <span class="plan-option-desc">Prof. Caique Franco · terça e quinta</span>
@@ -1345,7 +1321,7 @@
                 </label>
 
                 <label class="plan-option">
-                  <input type="radio" name="plano" value="Combo Boxe + Muay Thai — R$ 190">
+                  <input type="radio" name="plano" data-id="combo" value="Combo Boxe + Muay Thai — R$ 190">
                   <span class="plan-option-info">
                     <span class="plan-option-name">Combo Boxe + Muay Thai</span>
                     <span class="plan-option-desc">Horários regulares de cada modalidade</span>
@@ -1354,13 +1330,14 @@
                 </label>
 
                 <label class="plan-option">
-                  <input type="radio" name="plano" value="Treino Funcional — Seg. e Sex. — R$ 60">
+                  <input type="radio" name="plano" data-id="funcional" value="Treino Funcional — Seg. e Sex. — R$ 60">
                   <span class="plan-option-info">
                     <span class="plan-option-name">Treino Funcional</span>
                     <span class="plan-option-desc">Segundas e Sextas, 17h30–18h30</span>
                   </span>
                   <span class="plan-option-price">R$ 60</span>
                 </label>
+<!-- PLANOS:FORM:END -->
               </div>
             </fieldset>
             <div class="mf-group" id="preferredShift">
@@ -1455,7 +1432,7 @@
 <footer>
   <div class="footer-inner">
     <div class="footer-brand">
-      <img loading="lazy" src="assets/logo-sagat.webp" alt="André Sagat">
+      <img loading="lazy" src="assets/logo-sagat.webp" alt="André Sagat" width="500" height="500">
       <div>
         <div class="footer-brand-name">ANDRÉ SAGAT</div>
         <div class="footer-brand-sub">Muaythai GYM</div>
@@ -1466,10 +1443,11 @@
       <span style="color:#A67B12;font-size:.7rem;"><i aria-hidden="true" class="fa-solid fa-certificate"></i> Filiado à CBMT / BT</span>
     </div>
     <div class="footer-cbmt">
-      <img loading="lazy" src="assets/CBMTBT.png" alt="CBMT BT">
+      <img loading="lazy" src="assets/CBMTBT.png" alt="CBMT BT" width="160" height="146">
       <span>Filiação Oficial</span>
     </div>
   </div>
+<a class="wa-float" href="https://wa.me/5511966058202?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20a%20academia." target="_blank" rel="noopener noreferrer" aria-label="Falar com a academia pelo WhatsApp"><i aria-hidden="true" class="fa-brands fa-whatsapp"></i></a>
 </footer>
  
 <button aria-label="Voltar ao topo" class="scroll-top" id="scrollTop">
@@ -1489,6 +1467,11 @@
 
   form.addEventListener('change', updateShift);
   window.addEventListener('pageshow', updateShift);
+
+  document.querySelectorAll('[data-plano]').forEach(link => link.addEventListener('click', () => {
+    const option = form.querySelector('input[name="plano"][data-id="' + link.dataset.plano + '"]');
+    if (option) { option.checked = true; updateShift(); }
+  }));
 
   document.querySelector('.hero-actions a[href="#matricula"]').addEventListener('click', () => {
     document.getElementById('trialPlan').checked = true;
