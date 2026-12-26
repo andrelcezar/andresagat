@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>André Sagat Muaythai GYM — Academia de Muay Thai em São Paulo</title>
-<meta name="description" content="Academia de Muay Thai em São Paulo com mais de 10 anos de tradição. Aulas para adultos, crianças (Muay Thai Kids) e treino funcional. Matricule-se e faça uma aula experimental grátis.">
+<meta name="description" content="Academia de Muay Thai em São Paulo com mais de 10 anos de tradição. Aulas de Muay Thai e Boxe para adultos, crianças e adolescentes, e treino funcional. Grade 2027 a partir de 11/01. Matricule-se e faça uma aula experimental grátis.">
 <meta name="keywords" content="muay thai, academia de muay thai, muay thai são paulo, muay thai kids, andré sagat, treino funcional, luta">
 <meta name="author" content="André Sagat Muaythai GYM">
 <meta name="robots" content="index, follow">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="André Sagat Muaythai GYM — Academia de Muay Thai em São Paulo">
-<meta property="og:description" content="Academia de Muay Thai em São Paulo com mais de 10 anos de tradição. Aulas para adultos, crianças e treino funcional. Aula experimental grátis.">
+<meta property="og:description" content="Academia de Muay Thai em São Paulo com mais de 10 anos de tradição. Aulas de Muay Thai e Boxe para adultos, crianças e adolescentes, e treino funcional. Aula experimental grátis.">
 <meta property="og:image" content="https://andrelcezar.github.io/andresagat/assets/logo.sagat.png">
 <meta property="og:url" content="https://andrelcezar.github.io/andresagat/">
 <meta property="og:site_name" content="André Sagat Muaythai GYM">
@@ -206,6 +206,17 @@
   .horario-times li { font-family: 'Oswald', sans-serif; font-size: 1.05rem; color: var(--text); padding: 6px 0; border-bottom: 1px solid rgba(255,255,255,0.05); letter-spacing: 1px; display: flex; align-items: center; gap: 8px; }
   .horario-times li .fa-chevron-right { color: var(--gold); font-size: 0.65rem; }
   .horario-times li:last-child { border-bottom: none; }
+  .horario-sub { font-size: 0.8rem; color: var(--text-muted); margin: -0.6rem 0 1rem; line-height: 1.35; }
+  .horarios-intro { color: var(--text-muted); margin-top: 1rem; font-size: .95rem; }
+  .horarios-info { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; margin-top: 2rem; }
+  .info-callout { background: var(--dark2); border: 1px solid rgba(212,160,23,0.15); border-left: 4px solid var(--gold); border-radius: 4px; padding: 1.5rem; }
+  .info-callout strong { display: flex; align-items: center; gap: 8px; font-family: 'Oswald', sans-serif; font-size: 1rem; letter-spacing: 1px; text-transform: uppercase; color: var(--gold-light); margin-bottom: 0.6rem; }
+  .info-callout p { font-size: 0.9rem; color: var(--text); line-height: 1.6; }
+  .info-access { grid-column: 1 / -1; background: var(--dark2); border: 1px solid rgba(212,160,23,0.15); border-radius: 4px; padding: 1.5rem; }
+  .info-access h3 { font-family: 'Bebas Neue', sans-serif; font-size: 1.5rem; letter-spacing: 1.5px; color: #fff; margin-bottom: 1rem; }
+  .info-access ol { list-style: none; counter-reset: acesso; display: grid; gap: 0.75rem; }
+  .info-access li { counter-increment: acesso; display: flex; gap: 12px; align-items: flex-start; font-size: 0.92rem; line-height: 1.5; }
+  .info-access li::before { content: counter(acesso, decimal-leading-zero); flex-shrink: 0; font-family: 'Bebas Neue', sans-serif; font-size: 1.1rem; letter-spacing: 1px; background: var(--gold); color: var(--black); min-width: 32px; height: 28px; display: inline-flex; align-items: center; justify-content: center; border-radius: 3px; }
   .horario-note { font-size: 0.72rem; color: var(--gold); letter-spacing: 2px; margin-top: 0.75rem; font-family: 'Oswald', sans-serif; font-weight: 300; text-transform: uppercase; display: flex; align-items: center; gap: 6px; }
 
   /* MODALIDADES */
@@ -223,7 +234,7 @@
 
   /* PRICING */
   #pricing { background: var(--black); }
-  .pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-bottom: 1.5rem; }
+  .pricing-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem; margin-bottom: 1.5rem; }
   .pricing-card { background: var(--dark2); border: 1px solid rgba(212,160,23,0.15); border-radius: 4px; overflow: hidden; transition: all 0.3s; }
   .pricing-card:hover { border-color: rgba(212,160,23,0.5); transform: translateY(-4px); }
   .pricing-card.featured { border-color: var(--gold); border-width: 2px; }
@@ -433,10 +444,12 @@
   /* RESPONSIVE */
   @media (max-width: 1024px) {
     .horarios-grid { grid-template-columns: repeat(2, 1fr); }
+    .horarios-info { grid-template-columns: 1fr; }
     .team-grid-masters { grid-template-columns: 1fr 1fr; }
     .team-grid-athletes { grid-template-columns: repeat(2, 1fr); }
-    .pricing-grid { grid-template-columns: 1fr; }
+    .pricing-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
+  @media (max-width: 640px) { .pricing-grid, .horarios-grid { grid-template-columns: 1fr; } }
   @media (max-width: 960px) {
     .nav-links { display: none; }
     .hamburger { display: flex; }
@@ -627,11 +640,13 @@
     <span class="gold-stripe-item"><i aria-hidden="true" class="fas fa-fist-raised"></i> Muay Thai Adulto</span>
     <span class="gold-stripe-item"><i aria-hidden="true" class="fas fa-child"></i> Muay Thai Kids</span>
     <span class="gold-stripe-item"><i aria-hidden="true" class="fas fa-trophy"></i> Personal Fight</span>
+    <span class="gold-stripe-item"><i aria-hidden="true" class="fas fa-fist-raised"></i> Boxe</span>
     <span class="gold-stripe-item"><i aria-hidden="true" class="fas fa-fire"></i> Treino Funcional</span>
     <span class="gold-stripe-item"><i aria-hidden="true" class="fas fa-map-marker-alt"></i> Av. Cangaíba, 4530</span>
     <span class="gold-stripe-item"><i aria-hidden="true" class="fas fa-fist-raised"></i> Muay Thai Adulto</span>
     <span class="gold-stripe-item"><i aria-hidden="true" class="fas fa-child"></i> Muay Thai Kids</span>
     <span class="gold-stripe-item"><i aria-hidden="true" class="fas fa-trophy"></i> Personal Fight</span>
+    <span class="gold-stripe-item"><i aria-hidden="true" class="fas fa-fist-raised"></i> Boxe</span>
     <span class="gold-stripe-item"><i aria-hidden="true" class="fas fa-fire"></i> Treino Funcional</span>
     <span class="gold-stripe-item"><i aria-hidden="true" class="fas fa-map-marker-alt"></i> Av. Cangaíba, 4530</span>
   </div>
@@ -662,7 +677,7 @@
           </div>
           <div class="feature-item">
             <div class="feature-icon"><i aria-hidden="true" class="fa-solid fa-child-reaching"></i></div>
-            <div class="feature-text"><strong>Infantil</strong><span>8 a 12 anos</span></div>
+            <div class="feature-text"><strong>Formação</strong><span>8 a 15 anos</span></div>
           </div>
           <div class="feature-item">
             <div class="feature-icon"><i aria-hidden="true" class="fa-solid fa-dumbbell"></i></div>
@@ -678,37 +693,82 @@
 <section id="horarios">
   <div class="container">
     <div class="section-header">
-      <span class="section-label"><i aria-hidden="true" class="fa-solid fa-clock"></i> &nbsp;Grade de Aulas</span>
+      <span class="section-label"><i aria-hidden="true" class="fa-solid fa-clock"></i> &nbsp;Grade de Aulas 2027</span>
       <h2 class="section-title">HORÁRIOS DE <span class="gold">TREINO</span></h2>
       <div class="section-divider"></div>
+      <p class="horarios-intro">Nova organização das turmas a partir de 11 de janeiro de 2027. Aulas regulares de Muay Thai e Boxe com 1 hora de duração.</p>
     </div>
     <div class="horarios-grid">
       <div class="horario-card fade-in">
-        <div class="horario-icon"><i aria-hidden="true" class="fa-solid fa-sun"></i></div>
-        <div class="horario-title">MANHÃ</div>
+        <div class="horario-icon"><i aria-hidden="true" class="fa-solid fa-child-reaching"></i></div>
+        <div class="horario-title">KIDS</div>
+        <p class="horario-sub">8 a 11 anos · formação</p>
         <ul class="horario-times">
-          <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>07:00 – 08:30</li>
-          <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>08:30 – 10:00</li>
+          <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>Manhã · 09h – 10h</li>
+          <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>Tarde · 16h – 17h</li>
         </ul>
-        <p class="horario-note"><i aria-hidden="true" class="fa-solid fa-calendar-days"></i>Segunda a Sexta</p>
+        <p class="horario-note"><i aria-hidden="true" class="fa-solid fa-calendar-days"></i>Terça e quinta</p>
+      </div>
+      <div class="horario-card fade-in">
+        <div class="horario-icon"><i aria-hidden="true" class="fa-solid fa-medal"></i></div>
+        <div class="horario-title">FUTURO CAMPEÃO</div>
+        <p class="horario-sub">12 a 15 anos · formação</p>
+        <ul class="horario-times">
+          <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>Manhã · 09h – 10h</li>
+          <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>Tarde · 16h – 17h</li>
+        </ul>
+        <p class="horario-note"><i aria-hidden="true" class="fa-solid fa-calendar-days"></i>Seg., quarta e sexta</p>
+      </div>
+      <div class="horario-card fade-in">
+        <div class="horario-icon"><i aria-hidden="true" class="fa-solid fa-hand-fist"></i></div>
+        <div class="horario-title">THAI TALENTS</div>
+        <p class="horario-sub">16 anos ou mais · turmas coletivas</p>
+        <ul class="horario-times">
+          <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>Manhã · 07h – 08h</li>
+          <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>Manhã · 08h – 09h</li>
+          <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>Noite · 19h30 – 20h30</li>
+          <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>Noite · 20h30 – 21h30</li>
+        </ul>
+        <p class="horario-note"><i aria-hidden="true" class="fa-solid fa-calendar-days"></i>Seg., quarta e sexta</p>
       </div>
       <div class="horario-card fade-in">
         <div class="horario-icon"><i aria-hidden="true" class="fa-solid fa-cloud-sun"></i></div>
-        <div class="horario-title">TARDE</div>
+        <div class="horario-title">ALTERNATIVO</div>
+        <p class="horario-sub">Todos</p>
         <ul class="horario-times">
-          <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>15:00 – 16:30</li>
-          <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>16:30 – 18:00</li>
+          <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>Tarde · 15h – 16h</li>
         </ul>
-        <p class="horario-note"><i aria-hidden="true" class="fa-solid fa-calendar-days"></i>Segunda a Sexta</p>
+        <p class="horario-note"><i aria-hidden="true" class="fa-solid fa-calendar-days"></i>Seg., quarta e sexta</p>
       </div>
       <div class="horario-card fade-in">
-        <div class="horario-icon"><i aria-hidden="true" class="fa-solid fa-moon"></i></div>
-        <div class="horario-title">NOITE</div>
+        <div class="horario-icon"><i aria-hidden="true" class="fa-solid fa-trophy"></i></div>
+        <div class="horario-title">THAI COMPETITION</div>
+        <p class="horario-sub">Avançados e atletas</p>
         <ul class="horario-times">
-          <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>19:00 – 20:30</li>
-          <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>20:30 – 22:00</li>
+          <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>Manhã · início às 10h</li>
+          <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>Tarde · início às 17h30</li>
+          <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>Sem término fixo</li>
         </ul>
-        <p class="horario-note"><i aria-hidden="true" class="fa-solid fa-calendar-days"></i>Segunda a Sexta</p>
+        <p class="horario-note"><i aria-hidden="true" class="fa-solid fa-calendar-days"></i>Segunda a sexta</p>
+      </div>
+      <div class="horario-card fade-in">
+        <div class="horario-icon"><i aria-hidden="true" class="fa-solid fa-bolt"></i></div>
+        <div class="horario-title">BOXE</div>
+        <p class="horario-sub">Prof. Caique Franco</p>
+        <ul class="horario-times">
+          <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>Manhã · 07h30 – 08h30</li>
+          <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>Noite · 19h30 – 20h30</li>
+        </ul>
+        <p class="horario-note"><i aria-hidden="true" class="fa-solid fa-calendar-days"></i>Terça e quinta</p>
+      </div>
+      <div class="horario-card fade-in">
+        <div class="horario-icon"><i aria-hidden="true" class="fa-solid fa-layer-group"></i></div>
+        <div class="horario-title">COMBO</div>
+        <p class="horario-sub">Boxe + Muay Thai</p>
+        <ul class="horario-times">
+          <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>Horários regulares de cada modalidade</li>
+        </ul>
+        <p class="horario-note"><i aria-hidden="true" class="fa-solid fa-calendar-days"></i>Conforme a modalidade</p>
       </div>
       <div class="horario-card fade-in">
         <div class="horario-icon"><i aria-hidden="true" class="fa-solid fa-person-running"></i></div>
@@ -717,6 +777,24 @@
           <li><i aria-hidden="true" class="fa-solid fa-chevron-right"></i>17:30 – 18:30</li>
         </ul>
         <p class="horario-note"><i aria-hidden="true" class="fa-solid fa-calendar-days"></i>Seg. e Sexta</p>
+      </div>
+    </div>
+    <div class="horarios-info fade-in">
+      <div class="info-callout">
+        <strong><i aria-hidden="true" class="fa-solid fa-calendar-check"></i> Retorno em 11 de janeiro de 2027</strong>
+        <p>As aulas regulares de Muay Thai e Boxe passam a ter a mesma duração, de 1 hora, para garantir equilíbrio e tratamento justo entre as turmas. O time de competição tem horário de início, mas não tem horário fixo de término.</p>
+      </div>
+      <div class="info-callout">
+        <strong><i aria-hidden="true" class="fa-solid fa-triangle-exclamation"></i> Treino de competição não é aula</strong>
+        <p>É exclusivo para a preparação específica de avançados e atletas, mais intenso, exigente e cansativo. Em períodos de competição, a academia poderá abrir aos sábados, quando a equipe técnica considerar necessário. As aulas são ministradas nos horários das turmas regulares.</p>
+      </div>
+      <div class="info-access">
+        <h3>Acesso à academia e ao tatame</h3>
+        <ol>
+          <li>A partir de 11/01/2027, o acesso aos treinos será realizado exclusivamente pela catraca.</li>
+          <li>A turma que chegar enquanto outra aula estiver acontecendo deverá aguardar o encerramento da atividade antes de entrar no tatame.</li>
+          <li>Quem entrar no tatame antes da finalização da aula ficará sujeito à medida disciplinar definida pela coordenação.</li>
+        </ol>
       </div>
     </div>
   </div>
@@ -736,16 +814,16 @@
         <div class="modality-overlay">
           <span class="modality-tag"><i aria-hidden="true" class="fa-solid fa-hand-fist"></i> Arte Marcial</span>
           <h3 class="modality-name">MUAY THAI ADULTO</h3>
-          <p class="modality-desc">Treinos para condicionamento, técnica e luta. Aulas para iniciantes, intermediários e competidores.</p>
+          <p class="modality-desc">Treinos para condicionamento, técnica e luta. Turmas Thai Talents (16 anos ou mais), Alternativo e Thai Competition para avançados e atletas.</p>
         </div>
         <div class="modality-border"></div>
       </div>
       <div class="modality-card fade-in">
         <img loading="lazy" src="assets/modalidade-kids.jpg" alt="Muay Thai Kids">
         <div class="modality-overlay">
-          <span class="modality-tag"><i aria-hidden="true" class="fa-solid fa-child-reaching"></i> Infantil · 8–12 Anos</span>
+          <span class="modality-tag"><i aria-hidden="true" class="fa-solid fa-child-reaching"></i> Formação · 8 a 15 Anos</span>
           <h3 class="modality-name">MUAY THAI KIDS</h3>
-          <p class="modality-desc">Treinos voltados para crianças com foco em disciplina, coordenação motora e diversão.</p>
+          <p class="modality-desc">Turmas Kids (8 a 11 anos) e Futuro Campeão (12 a 15 anos), separadas por idade, com foco em disciplina, coordenação e evolução.</p>
         </div>
         <div class="modality-border"></div>
       </div>
@@ -769,9 +847,26 @@
       <span class="section-label"><i aria-hidden="true" class="fa-solid fa-tag"></i> &nbsp;Investimento</span>
       <h2 class="section-title">PLANOS E <span class="gold">VALORES</span></h2>
       <div class="section-divider"></div>
-      <p style="color:var(--text-muted);margin-top:1rem;font-size:.95rem;">Escolha o plano ideal para a sua rotina. Matricule-se e comece hoje.</p>
+      <p style="color:var(--text-muted);margin-top:1rem;font-size:.95rem;">Valores de mensalidade a partir de 11/01/2027. Escolha o plano ideal para a sua rotina e matricule-se.</p>
     </div>
     <div class="pricing-grid">
+      <div class="pricing-card featured fade-in">
+        <div class="pricing-card-header">
+          <div class="featured-badge"><i aria-hidden="true" class="fa-solid fa-star"></i> Mais Popular</div>
+          <div class="pricing-type"><i aria-hidden="true" class="fa-solid fa-child-reaching"></i> Formação</div>
+          <div class="pricing-name">KIDS E FUTURO CAMPEÃO</div>
+        </div>
+        <div class="pricing-card-body">
+          <div class="price-row">
+            <span class="price-label"><i aria-hidden="true" class="fa-solid fa-calendar-week"></i> Kids · 8 a 11 anos</span>
+            <span class="price-value"><span class="currency">R$</span> 110</span>
+          </div>
+          <div class="price-row">
+            <span class="price-label"><i aria-hidden="true" class="fa-solid fa-calendar-week"></i> Futuro Campeão · 12 a 15 anos</span>
+            <span class="price-value"><span class="currency">R$</span> 120</span>
+          </div>
+        </div>
+      </div>
       <div class="pricing-card fade-in">
         <div class="pricing-card-header">
           <div class="pricing-type"><i aria-hidden="true" class="fa-solid fa-hand-fist"></i> Muay Thai</div>
@@ -779,25 +874,32 @@
         </div>
         <div class="pricing-card-body">
           <div class="price-row">
-            <span class="price-label"><i aria-hidden="true" class="fa-solid fa-calendar-week"></i> 3× por semana</span>
-            <span class="price-value"><span class="currency">R$</span> 110</span>
+            <span class="price-label"><i aria-hidden="true" class="fa-solid fa-calendar-week"></i> Thai Talents · 16 anos ou mais</span>
+            <span class="price-value"><span class="currency">R$</span> 140</span>
           </div>
           <div class="price-row">
-            <span class="price-label"><i aria-hidden="true" class="fa-solid fa-calendar-check"></i> Segunda a Sexta</span>
-            <span class="price-value"><span class="currency">R$</span> 130</span>
+            <span class="price-label"><i aria-hidden="true" class="fa-solid fa-calendar-check"></i> Alternativo · todos, 15h às 16h</span>
+            <span class="price-value"><span class="currency">R$</span> 140</span>
+          </div>
+          <div class="price-row">
+            <span class="price-label"><i aria-hidden="true" class="fa-solid fa-trophy"></i> Thai Competition · avançados e atletas</span>
+            <span class="price-value"><span class="currency">R$</span> 150</span>
           </div>
         </div>
       </div>
-      <div class="pricing-card featured fade-in">
+      <div class="pricing-card fade-in">
         <div class="pricing-card-header">
-          <div class="featured-badge"><i aria-hidden="true" class="fa-solid fa-star"></i> Mais Popular</div>
-          <div class="pricing-type"><i aria-hidden="true" class="fa-solid fa-child-reaching"></i> Infantil</div>
-          <div class="pricing-name">MUAY THAI KIDS</div>
+          <div class="pricing-type"><i aria-hidden="true" class="fa-solid fa-bolt"></i> Boxe</div>
+          <div class="pricing-name">BOXE E COMBO</div>
         </div>
         <div class="pricing-card-body">
           <div class="price-row">
-            <span class="price-label"><i aria-hidden="true" class="fa-solid fa-calendar-week"></i> 8 a 12 anos</span>
+            <span class="price-label"><i aria-hidden="true" class="fa-solid fa-calendar-week"></i> Boxe · Prof. Caique Franco</span>
             <span class="price-value"><span class="currency">R$</span> 110</span>
+          </div>
+          <div class="price-row">
+            <span class="price-label"><i aria-hidden="true" class="fa-solid fa-layer-group"></i> Combo Boxe + Muay Thai</span>
+            <span class="price-value"><span class="currency">R$</span> 190</span>
           </div>
         </div>
       </div>
@@ -1144,15 +1246,15 @@
           <div class="mat-benefit">
             <div class="mat-benefit-icon"><i aria-hidden="true" class="fa-solid fa-child-reaching"></i></div>
             <div class="mat-benefit-text">
-              <strong>Muay Thai Kids</strong>
-              <span>Para crianças de 8 a 12 anos</span>
+              <strong>Kids e Futuro Campeão</strong>
+              <span>Turmas de 8 a 11 e de 12 a 15 anos</span>
             </div>
           </div>
           <div class="mat-benefit">
             <div class="mat-benefit-icon"><i aria-hidden="true" class="fa-solid fa-calendar-check"></i></div>
             <div class="mat-benefit-text">
               <strong>Horários Flexíveis</strong>
-              <span>Manhã, tarde e noite — de seg. a sexta</span>
+              <span>Manhã, tarde e noite — de segunda a sexta</span>
             </div>
           </div>
         </div>
@@ -1189,30 +1291,66 @@
                 </label>
 
                 <label class="plan-option">
-                  <input type="radio" name="plano" value="Muay Thai Adulto — 3x por semana — R$ 110">
+                  <input type="radio" name="plano" value="Kids (8 a 11 anos) — Terça e quinta — R$ 110">
                   <span class="plan-option-info">
-                    <span class="plan-option-name">Muay Thai Adulto — 3×/sem</span>
-                    <span class="plan-option-desc">Segunda, Quarta e Sexta</span>
+                    <span class="plan-option-name">Kids</span>
+                    <span class="plan-option-desc">8 a 11 anos · terça e quinta</span>
                   </span>
                   <span class="plan-option-price">R$ 110</span>
                 </label>
 
                 <label class="plan-option">
-                  <input type="radio" name="plano" value="Muay Thai Adulto — Segunda a Sexta — R$ 130">
+                  <input type="radio" name="plano" value="Futuro Campeão (12 a 15 anos) — Segunda, quarta e sexta — R$ 120">
                   <span class="plan-option-info">
-                    <span class="plan-option-name">Muay Thai Adulto — Seg a Sex</span>
-                    <span class="plan-option-desc">Treinos diários de segunda a sexta</span>
+                    <span class="plan-option-name">Futuro Campeão</span>
+                    <span class="plan-option-desc">12 a 15 anos · seg., quarta e sexta</span>
                   </span>
-                  <span class="plan-option-price">R$ 130</span>
+                  <span class="plan-option-price">R$ 120</span>
                 </label>
 
                 <label class="plan-option">
-                  <input type="radio" name="plano" value="Muay Thai Kids — R$ 110">
+                  <input type="radio" name="plano" value="Thai Talents (16 anos ou mais) — Segunda, quarta e sexta — R$ 140">
                   <span class="plan-option-info">
-                    <span class="plan-option-name">Muay Thai Kids</span>
-                    <span class="plan-option-desc">Para crianças de 8 a 12 anos</span>
+                    <span class="plan-option-name">Thai Talents</span>
+                    <span class="plan-option-desc">16 anos ou mais · seg., quarta e sexta</span>
+                  </span>
+                  <span class="plan-option-price">R$ 140</span>
+                </label>
+
+                <label class="plan-option">
+                  <input type="radio" name="plano" value="Alternativo (15h às 16h) — Segunda, quarta e sexta — R$ 140">
+                  <span class="plan-option-info">
+                    <span class="plan-option-name">Alternativo</span>
+                    <span class="plan-option-desc">Todos · 15h às 16h · seg., quarta e sexta</span>
+                  </span>
+                  <span class="plan-option-price">R$ 140</span>
+                </label>
+
+                <label class="plan-option">
+                  <input type="radio" name="plano" value="Thai Competition (avançados e atletas) — Segunda a sexta — R$ 150">
+                  <span class="plan-option-info">
+                    <span class="plan-option-name">Thai Competition</span>
+                    <span class="plan-option-desc">Avançados e atletas · segunda a sexta</span>
+                  </span>
+                  <span class="plan-option-price">R$ 150</span>
+                </label>
+
+                <label class="plan-option">
+                  <input type="radio" name="plano" value="Boxe (Prof. Caique Franco) — Terça e quinta — R$ 110">
+                  <span class="plan-option-info">
+                    <span class="plan-option-name">Boxe</span>
+                    <span class="plan-option-desc">Prof. Caique Franco · terça e quinta</span>
                   </span>
                   <span class="plan-option-price">R$ 110</span>
+                </label>
+
+                <label class="plan-option">
+                  <input type="radio" name="plano" value="Combo Boxe + Muay Thai — R$ 190">
+                  <span class="plan-option-info">
+                    <span class="plan-option-name">Combo Boxe + Muay Thai</span>
+                    <span class="plan-option-desc">Horários regulares de cada modalidade</span>
+                  </span>
+                  <span class="plan-option-price">R$ 190</span>
                 </label>
 
                 <label class="plan-option">
@@ -1223,7 +1361,6 @@
                   </span>
                   <span class="plan-option-price">R$ 60</span>
                 </label>
-
               </div>
             </fieldset>
             <div class="mf-group" id="preferredShift">
@@ -1241,7 +1378,7 @@
             <button class="mat-submit" type="submit">
               <i aria-hidden="true" class="fa-brands fa-whatsapp"></i> Continuar no WhatsApp
             </button>
-            <p class="mat-privacy" id="matPrivacy">Você revisa e envia a mensagem no WhatsApp. Para o Muay Thai Kids, o contato deve ser feito pelo responsável.</p>
+            <p class="mat-privacy" id="matPrivacy">Você revisa e envia a mensagem no WhatsApp. Para Kids e Futuro Campeão, o contato deve ser feito pelo responsável.</p>
             <p class="mat-privacy"><a href="privacidade.html">Privacidade e contato</a></p>
             <noscript><p><a href="https://wa.me/5511966058202">Conversar com a academia pelo WhatsApp</a></p></noscript>
           </div>
