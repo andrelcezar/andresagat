@@ -366,15 +366,29 @@
 
   /* PATROCINADORES */
   #patrocinadores { background: var(--dark); }
-  .sponsors-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1.25rem; }
+  .sponsors-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; }
   .sponsor-card {
     background: var(--dark2); border: 1px solid rgba(212,160,23,0.15); border-radius: 6px;
-    height: 112px; padding: 1.25rem; display: flex; align-items: center; justify-content: center;
+    height: 128px; padding: 1.25rem; display: flex; align-items: center; justify-content: center;
     filter: grayscale(100%) brightness(0.8); transition: all 0.3s;
   }
   .sponsor-card:hover { border-color: var(--gold); filter: grayscale(0%) brightness(1); transform: translateY(-4px); box-shadow: 0 12px 30px rgba(0,0,0,0.4); }
   .sponsor-card img { max-height: 100%; max-width: 100%; object-fit: contain; }
   .sponsor-card .sponsor-logo-light { filter: grayscale(1) invert(1); mix-blend-mode: screen; }
+  .supporters-box {
+    margin-top: 2.5rem; padding: 2rem 1.5rem; text-align: center;
+    background: var(--dark2); border: 1px solid var(--gold); border-radius: 6px;
+  }
+  .supporters-title { font-family: 'Oswald', sans-serif; font-size: 1.15rem; font-weight: 600; letter-spacing: 2px; color: var(--gold-light); text-transform: uppercase; margin-bottom: 1.5rem; }
+  .supporters-list { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 2rem; }
+  .supporters-list li { font-family: 'Bebas Neue', sans-serif; font-size: clamp(1.5rem, 3.2vw, 2.1rem); letter-spacing: 1.5px; color: #fff; line-height: 1.1; }
+  .sponsors-tagline { margin-top: 2rem; text-align: center; font-family: 'Oswald', sans-serif; font-size: 1.05rem; font-weight: 500; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold-light); }
+  @media (max-width: 960px) { .sponsors-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (max-width: 600px) {
+    .sponsors-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.85rem; }
+    .sponsor-card { height: 112px; padding: 1rem; }
+    .supporters-list { grid-template-columns: 1fr; }
+  }
 
 
   /* CONTACT */
@@ -1066,25 +1080,33 @@
   <div class="container">
     <div class="section-header">
       <span class="section-label"><i aria-hidden="true" class="fa-solid fa-handshake"></i> &nbsp;Apoio</span>
-      <h2 class="section-title">PARCEIROS <span class="gold">&amp; APOIADORES</span></h2>
+      <h2 class="section-title">PARCEIROS <span class="gold">&amp; APOIADORES OFICIAIS</span></h2>
       <div class="section-divider"></div>
     </div>
     <div class="sponsors-grid">
-      <div class="sponsor-card"><img loading="lazy" src="assets/skyfit.png" alt="Skyfit"></div>
-      <div class="sponsor-card"><img loading="lazy" src="assets/swift.svg" alt="Swift"></div>
-      <div class="sponsor-card"><img loading="lazy" src="assets/rampazos-salgados.png" alt="Rampazo's Salgados"></div>
-      <div class="sponsor-card"><img loading="lazy" src="assets/dent.png" alt="Gonzaga & Oliveira Odontologia"></div>
       <div class="sponsor-card"><img loading="lazy" src="assets/la-firma-bar.png" alt="La Firma Bar"></div>
-      <div class="sponsor-card"><img loading="lazy" src="assets/dream-cakes.png" alt="Dream Cake's - Doceria da Nath"></div>
-      <div class="sponsor-card"><img loading="lazy" src="assets/torres-barber.png" alt="Torres Barber & Co."></div>
-      <div class="sponsor-card"><img loading="lazy" src="assets/otica-organiza.png" alt="Ótica Organiza"></div>
-      <div class="sponsor-card"><img loading="lazy" src="assets/stammp-b.png" alt="Stammp B - Estamparia Personalizada"></div>
-      <div class="sponsor-card"><img class="sponsor-logo-light" loading="lazy" src="assets/caesp.webp" width="588" height="192" alt="CAESP — Caminhos do Esporte"></div>
+      <div class="sponsor-card"><img loading="lazy" src="assets/rysen-eventos.png" width="500" height="223" alt="Rysen Eventos"></div>
+      <div class="sponsor-card"><img loading="lazy" src="assets/sao-jorge-hamburgueria.png" width="400" height="447" alt="São Jorge Hamburgueria"></div>
       <div class="sponsor-card"><img loading="lazy" src="assets/luciana-lima.png" alt="Luciana Lima Semijoias"></div>
-      <div class="sponsor-card"><img loading="lazy" src="assets/aurelinha-espeto.png" alt="Aurelinha Espeto"></div>
+      <div class="sponsor-card"><img loading="lazy" src="assets/stammp-b.png" alt="Stammp B - Estamparia Personalizada"></div>
       <div class="sponsor-card"><img loading="lazy" src="assets/maria-carvalho-perfumes.png" alt="Maria Carvalho Perfumes"></div>
-      <div class="sponsor-card"><img loading="lazy" src="assets/espaco-haz.png" alt="Espaço HAZ — Fotografia e Videomaker"></div>
+      <div class="sponsor-card"><img loading="lazy" src="assets/dream-cakes.png" alt="Dream Cake's - Doceria da Nath"></div>
+      <div class="sponsor-card"><img loading="lazy" src="assets/aurelinha-espeto.png" alt="Aurelinha Espeto"></div>
+      <div class="sponsor-card"><img class="sponsor-logo-light" loading="lazy" src="assets/caesp.webp" width="588" height="192" alt="CAESP — Caminhos do Esporte"></div>
+      <div class="sponsor-card"><img loading="lazy" src="assets/otica-organiza.png" alt="Ótica Organiza"></div>
+      <div class="sponsor-card"><img loading="lazy" src="assets/torres-barber.png" alt="Torres Barber & Co."></div>
+      <div class="sponsor-card"><img loading="lazy" src="assets/rampazos-salgados.png" alt="Rampazo's Salgados"></div>
     </div>
+    <div class="supporters-box">
+      <h3 class="supporters-title">Apoiadores individuais</h3>
+      <ul class="supporters-list">
+        <li>Tenente Niquio</li>
+        <li>Sargento Martins</li>
+        <li>Suzana</li>
+        <li>André</li>
+      </ul>
+    </div>
+    <p class="sponsors-tagline">Juntos, fortalecendo o esporte.</p>
   </div>
 </section>
  
