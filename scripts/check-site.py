@@ -20,6 +20,8 @@ class Page(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        if tag == 'img' and attrs.get('src') and '$' not in attrs['src']:
+            assert attrs.get('width') and attrs.get('height'), f"Imagem sem width/height: {attrs['src']}"
         if 'id' in attrs:
             assert attrs['id'] not in self.ids, f"ID duplicado: {attrs['id']}"
             self.ids.add(attrs['id'])
@@ -71,4 +73,5 @@ for entry in ElementTree.parse(ROOT / 'sitemap.xml').findall('.//{*}loc'):
     assert target in pages, f'Sitemap aponta para página ausente: {entry.text}'
 
 assert not (ROOT / 'blog_adm.html').exists(), 'Painel antigo no deploy'
+subprocess.run(['python3', str(ROOT / 'scripts' / 'build-planos.py'), '--check'], check=True)
 print('Páginas, referências internas, scripts, blog e sitemap verificados.')

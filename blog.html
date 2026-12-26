@@ -36,7 +36,7 @@
   /* NAV */
   nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(10,10,10,0.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(212,160,23,0.2);padding:0 2rem;height:70px;display:flex;align-items:center;justify-content:space-between;transition:border-color .3s}
   .nav-logo{display:flex;align-items:center;gap:12px;text-decoration:none}
-  .nav-logo img{height:44px;filter:drop-shadow(0 0 8px rgba(212,160,23,.4))}
+  .nav-logo img{width:auto;height:44px;filter:drop-shadow(0 0 8px rgba(212,160,23,.4))}
   .nav-brand{font-family:'Bebas Neue',sans-serif;font-size:1.4rem;color:var(--gold);letter-spacing:2px;line-height:1.1}
   .nav-brand span{display:block;font-size:.7rem;letter-spacing:4px;color:var(--text-muted);font-family:'Oswald',sans-serif;font-weight:300}
   .nav-links{display:flex;gap:1.8rem;list-style:none;align-items:center}
@@ -125,7 +125,7 @@
   footer{background:var(--dark);border-top:1px solid rgba(212,160,23,.15);padding:3rem 2rem}
   .footer-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1.5rem}
   .footer-brand{display:flex;align-items:center;gap:12px;text-decoration:none}
-  .footer-brand img{height:44px;filter:drop-shadow(0 0 8px rgba(212,160,23,.3))}
+  .footer-brand img{width:auto;height:44px;filter:drop-shadow(0 0 8px rgba(212,160,23,.3))}
   .footer-brand-name{font-family:'Bebas Neue',sans-serif;font-size:1.2rem;color:var(--gold);letter-spacing:2px}
   .footer-brand-sub{font-size:.7rem;color:var(--text-muted);font-family:'Oswald',sans-serif;letter-spacing:3px}
   .footer-copy{color:var(--text-muted);font-size:.78rem;text-align:center;line-height:1.7}
@@ -165,13 +165,12 @@
 <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
 <nav id="navbar" aria-label="Navegação principal">
   <a href="index.html" class="nav-logo">
-    <img src="assets/logo-sagat.webp" alt="André Sagat">
+    <img src="assets/logo-sagat.webp" alt="André Sagat" width="500" height="500">
     <div class="nav-brand">André Sagat <span>Muaythai Gym</span></div>
   </a>
   <ul class="nav-links" id="navLinks">
     <li><a href="index.html">Home</a></li>
-    <li><a href="index.html#horarios">Horários</a></li>
-    <li><a href="index.html#pricing">Planos</a></li>
+    <li><a href="index.html#horarios">Horários e Planos</a></li>
     <li><a href="blog.html" class="active" aria-current="page">Blog</a></li>
     <li><a href="index.html#matricula" class="nav-cta"><i aria-hidden="true" class="fa-solid fa-dumbbell"></i> Matricule-se</a></li>
   </ul>
@@ -242,7 +241,7 @@
 <footer>
   <div class="footer-inner">
     <a href="index.html" class="footer-brand">
-      <img src="assets/logo-sagat.webp" alt="André Sagat">
+      <img src="assets/logo-sagat.webp" alt="André Sagat" width="500" height="500">
       <div>
         <div class="footer-brand-name">ANDRÉ SAGAT</div>
         <div class="footer-brand-sub">Muaythai GYM</div>
