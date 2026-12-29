@@ -110,11 +110,11 @@
   .nav-brand { font-family: 'Bebas Neue', sans-serif; font-size: 1.4rem; color: var(--gold); letter-spacing: 2px; line-height: 1.1; }
   .nav-brand span { display: block; font-size: 0.7rem; letter-spacing: 4px; color: var(--text-muted); font-family: 'Oswald', sans-serif; font-weight: 300; }
   .nav-links { display: flex; gap: 1.8rem; list-style: none; }
-  .nav-links a { color: var(--text-muted); text-decoration: none; font-family: 'Oswald', sans-serif; font-weight: 400; font-size: 0.82rem; letter-spacing: 2px; text-transform: uppercase; transition: color 0.3s; }
+  .nav-links a { display: inline-block; padding: 0.55rem 0; color: var(--text-muted); text-decoration: none; font-family: 'Oswald', sans-serif; font-weight: 400; font-size: 0.82rem; letter-spacing: 2px; text-transform: uppercase; transition: color 0.3s; }
   .nav-links a:hover { color: var(--gold); }
   .nav-cta { background: var(--gold) !important; color: var(--black) !important; padding: 8px 20px; border-radius: 2px; font-weight: 600 !important; display: inline-flex !important; align-items: center; gap: 6px; }
   .nav-cta:hover { background: var(--gold-light) !important; }
-  .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; }
+  .hamburger { display: none; flex-direction: column; justify-content: center; align-items: center; gap: 5px; cursor: pointer; background: none; border: none; padding: 0; min-width: 44px; min-height: 44px; }
   .hamburger span { width: 24px; height: 2px; background: var(--gold); transition: all 0.3s; }
 
   /* HERO */
@@ -188,7 +188,7 @@
   section { padding: 6rem 2rem; }
   .section-header { text-align: center; margin-bottom: 4rem; }
   .section-label { font-family: 'Oswald', sans-serif; font-size: 0.75rem; letter-spacing: 4px; color: var(--gold); text-transform: uppercase; margin-bottom: 0.75rem; display: block; }
-  .section-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(2.5rem,5vw,4rem); color: #fff; line-height: 1; }
+  .section-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(2.25rem,5vw,4rem); color: #fff; line-height: 1; overflow-wrap: break-word; }
   .section-title .gold { color: var(--gold); }
   .section-divider { width: 60px; height: 3px; background: linear-gradient(90deg, var(--gold), transparent); margin: 1.5rem auto 0; }
   .container { max-width: 1200px; margin: 0 auto; }
@@ -210,7 +210,7 @@
   .about-img-wrap img { display: block; width: 100%; height: auto; }
   .about-img-tag { position: absolute; bottom:0; right:0; background: var(--gold); color: var(--black); font-family: 'Bebas Neue', sans-serif; font-size: 1.05rem; padding: 12px 20px; letter-spacing: 2px; clip-path: polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px); display: flex; align-items: center; gap: 8px; }
   .about-content p { color: var(--text-muted); line-height: 1.8; margin-bottom: 1.5rem; font-size: 1.05rem; }
-  .about-features { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 2rem; }
+  .about-features { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1rem; margin-top: 2rem; }
   .feature-item { display: flex; align-items: flex-start; gap: 12px; }
   .feature-icon { width: 38px; height: 38px; background: rgba(212,160,23,0.1); border: 1px solid rgba(212,160,23,0.3); display: flex; align-items: center; justify-content: center; flex-shrink: 0; color: var(--gold); font-size: 1rem; }
   .feature-text strong { font-family: 'Oswald', sans-serif; font-weight: 500; color: #fff; display: block; font-size: 0.9rem; letter-spacing: 1px; }
@@ -359,7 +359,7 @@
   .kaio-tagline { font-family: 'Oswald', sans-serif; font-size: 0.82rem; color: var(--text); letter-spacing: 1px; display: flex; align-items: center; gap: 8px; }
   .kaio-tagline .fa { color: var(--gold); }
   @media (max-width: 1024px) {
-    .kaio-grid { grid-template-columns: 1fr; padding: 2rem; }
+    .kaio-grid { grid-template-columns: minmax(0, 1fr); padding: 2rem; }
     .kaio-photo-wrap { max-width: 340px; margin: 0 auto; }
   }
   @media (max-width: 768px) {
@@ -417,7 +417,7 @@
   @media (max-width: 600px) {
     .sponsors-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.85rem; }
     .sponsor-card { height: 112px; padding: 1rem; }
-    .supporters-list { grid-template-columns: 1fr; }
+    .supporters-list { grid-template-columns: minmax(0, 1fr); }
   }
 
 
@@ -436,7 +436,14 @@
   .social-links { display: flex; gap: 1rem; margin-top: 2rem; flex-wrap: wrap; }
   .social-link { display: flex; align-items: center; gap: 8px; padding: 10px 18px; border: 1px solid rgba(212,160,23,0.25); color: var(--text-muted); text-decoration: none; font-family: 'Oswald', sans-serif; font-size: 0.82rem; letter-spacing: 1px; transition: all 0.3s; border-radius: 2px; }
   .social-link:hover { border-color: var(--gold); color: var(--gold); background: rgba(212,160,23,0.05); }
-  .contact-map { display: flex; align-items: center; justify-content: center; padding: 1rem; }
+  .contact-map { display: flex; flex-direction: column; gap: 1rem; padding: 0; }
+  .map-frame { position: relative; min-height: 360px; border: 1px solid rgba(212,160,23,0.25); border-radius: 6px; background: var(--dark2); overflow: hidden; display: flex; align-items: center; justify-content: center; text-align: center; padding: 2rem; }
+  .map-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .map-placeholder { max-width: 22rem; }
+  .map-placeholder strong { display: block; font-family: 'Oswald', sans-serif; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin-bottom: .5rem; }
+  .map-placeholder p { color: var(--text-muted); margin-bottom: 1.25rem; }
+  .map-actions { display: flex; flex-wrap: wrap; gap: .75rem; justify-content: center; }
+  .mat-privacy-link { display: inline-block; padding: .6rem .5rem; }
 
   /* FOOTER */
   footer { background: var(--dark); border-top: 1px solid rgba(212,160,23,0.15); padding: 3rem 2rem; }
@@ -465,26 +472,34 @@
   /* RESPONSIVE */
   @media (max-width: 1024px) {
     .horarios-grid { grid-template-columns: repeat(2, 1fr); }
-    .horarios-info { grid-template-columns: 1fr; }
+    .horarios-info { grid-template-columns: minmax(0, 1fr); }
     .team-grid-masters { grid-template-columns: 1fr 1fr; }
     .team-grid-athletes { grid-template-columns: repeat(2, 1fr); }
   }
-  @media (max-width: 640px) { .horarios-grid { grid-template-columns: 1fr; } }
+  @media (max-width: 640px) { .horarios-grid { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 380px) {
+    .btn-primary, .btn-secondary { padding: 14px 20px; letter-spacing: 1.5px; }
+    .hero-actions { gap: .75rem; }
+    .hero-stats { gap: 1.25rem; }
+    .hero-badge { letter-spacing: 2px; }
+    .about-features { grid-template-columns: minmax(0, 1fr); }
+  }
   @media (max-width: 960px) {
     .nav-links { display: none; }
     .hamburger { display: flex; }
-    .nav-links.open { display: flex; flex-direction: column; position: fixed; top: 70px; left: 0; right: 0; max-height: calc(100dvh - 70px); overflow-y: auto; background: rgba(10,10,10,0.98); padding: 2rem; gap: 1.5rem; border-bottom: 1px solid rgba(212,160,23,0.2); }
-    .hero-content { grid-template-columns: 1fr; text-align: center; }
+    .nav-links.open { display: flex; flex-direction: column; position: fixed; top: 70px; left: 0; right: 0; max-height: calc(100dvh - 70px); overflow-y: auto; background: rgba(10,10,10,0.98); padding: 1.5rem 2rem; gap: 0.25rem; border-bottom: 1px solid rgba(212,160,23,0.2); }
+    .hero-content { grid-template-columns: minmax(0, 1fr); text-align: center; }
+    .hero-text { min-width: 0; }
     .hero-visual { display: none; }
     .hero-actions { justify-content: center; }
     .hero-stats { justify-content: center; }
-    .about-grid { grid-template-columns: 1fr; }
-    .modalities-grid { grid-template-columns: 1fr; }
-    .team-grid-masters { grid-template-columns: 1fr; }
+    .about-grid { grid-template-columns: minmax(0, 1fr); }
+    .modalities-grid { grid-template-columns: minmax(0, 1fr); }
+    .team-grid-masters { grid-template-columns: minmax(0, 1fr); }
     .team-grid-athletes { grid-template-columns: 1fr 1fr; }
-    .eventos-slider { grid-template-columns: 1fr; }
+    .eventos-slider { grid-template-columns: minmax(0, 1fr); }
     .contact-grid { grid-template-columns: minmax(0,1fr); }
-    .pricing-extras { grid-template-columns: 1fr; }
+    .pricing-extras { grid-template-columns: minmax(0, 1fr); }
     .footer-inner { flex-direction: column; align-items: center; text-align: center; }
   }
 
@@ -567,7 +582,7 @@
   .novidade-title { font-family: 'Bebas Neue',sans-serif; font-size: 1.2rem; color: #fff; letter-spacing: 1px; margin-bottom: 0.4rem; }
   .novidade-excerpt { font-size: 0.82rem; color: var(--text-muted); line-height: 1.6; }
   .novidades-cta { text-align: center; margin-top: 2rem; }
-  @media (max-width:768px) { .novidades-grid { grid-template-columns: 1fr; } }
+  @media (max-width:768px) { .novidades-grid { grid-template-columns: minmax(0, 1fr); } }
 
   .skip-link { position: fixed; top: 0; left: 1rem; z-index: 3000; padding: .75rem; background: #fff; color: #111; transform: translateY(-110%); }
   .skip-link:focus { transform: none; }
@@ -586,7 +601,7 @@
 <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
 <nav id="navbar" aria-label="Navegação principal">
   <a href="#home" class="nav-logo">
-    <img src="assets/logo-sagat.webp" alt="André Sagat Logo" width="500" height="500">
+    <img src="assets/logo-sagat-112.webp" alt="André Sagat Logo" width="112" height="112">
     <div class="nav-brand">
       André Sagat
       <span>Muaythai Gym</span>
@@ -1356,7 +1371,7 @@
               <i aria-hidden="true" class="fa-brands fa-whatsapp"></i> Continuar no WhatsApp
             </button>
             <p class="mat-privacy" id="matPrivacy">Você revisa e envia a mensagem no WhatsApp. Para Kids e Futuro Campeão, o contato deve ser feito pelo responsável.</p>
-            <p class="mat-privacy"><a href="privacidade.html">Privacidade e contato</a></p>
+            <p class="mat-privacy"><a class="mat-privacy-link" href="privacidade.html">Privacidade e contato</a></p>
             <noscript><p><a href="https://wa.me/5511966058202">Conversar com a academia pelo WhatsApp</a></p></noscript>
           </div>
         </form>
@@ -1378,7 +1393,7 @@
         <h3>VENHA TREINAR COM A GENTE</h3>
         <p>Estamos prontos para receber você. Venha fazer uma aula experimental e conhecer nossa equipe.</p>
         <div class="contact-items">
-          <a href="https://maps.google.com/?q=Avenida+Cangaíba+4530+São+Paulo" target="_blank" rel="noopener noreferrer" class="contact-item">
+          <a href="https://maps.google.com/?q=Avenida+Canga%C3%ADba+4530+S%C3%A3o+Paulo" target="_blank" rel="noopener noreferrer" class="contact-item">
             <div class="contact-item-icon"><i aria-hidden="true" class="fa-solid fa-location-dot"></i></div>
             <div class="contact-item-text">
               <strong>Endereço</strong>
@@ -1417,9 +1432,16 @@
         </div>
       </div>
       <div class="contact-map fade-in">
-        <a class="btn-secondary" href="https://maps.google.com/?q=Avenida+Canga%C3%ADba+4530+S%C3%A3o+Paulo">
-          Abrir localização no Google Maps
-        </a>
+        <div class="map-frame" id="mapFrame">
+          <div class="map-placeholder">
+            <strong>Avenida Cangaíba, 4530</strong>
+            <p>São Paulo, SP. O mapa do Google só é carregado quando você pedir.</p>
+            <div class="map-actions">
+              <button type="button" class="btn-primary" id="mapLoad">Mostrar mapa</button>
+              <a class="btn-secondary" href="https://maps.google.com/?q=Avenida+Canga%C3%ADba+4530+S%C3%A3o+Paulo" target="_blank" rel="noopener noreferrer">Abrir no Google Maps</a>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </div>
@@ -1432,7 +1454,7 @@
 <footer>
   <div class="footer-inner">
     <div class="footer-brand">
-      <img loading="lazy" src="assets/logo-sagat.webp" alt="André Sagat" width="500" height="500">
+      <img loading="lazy" src="assets/logo-sagat-112.webp" alt="André Sagat" width="112" height="112">
       <div>
         <div class="footer-brand-name">ANDRÉ SAGAT</div>
         <div class="footer-brand-sub">Muaythai GYM</div>
@@ -1472,6 +1494,17 @@
     const option = form.querySelector('input[name="plano"][data-id="' + link.dataset.plano + '"]');
     if (option) { option.checked = true; updateShift(); }
   }));
+
+  const mapLoad = document.getElementById('mapLoad');
+  if (mapLoad) mapLoad.addEventListener('click', () => {
+    const frame = document.getElementById('mapFrame');
+    const map = document.createElement('iframe');
+    map.title = 'Mapa da André Sagat Muaythai GYM, Avenida Cangaíba, 4530, São Paulo';
+    map.src = 'https://maps.google.com/maps?q=Avenida+Canga%C3%ADba+4530+S%C3%A3o+Paulo&hl=pt-BR&output=embed';
+    map.loading = 'lazy';
+    map.referrerPolicy = 'no-referrer-when-downgrade';
+    frame.replaceChildren(map);
+  });
 
   document.querySelector('.hero-actions a[href="#matricula"]').addEventListener('click', () => {
     document.getElementById('trialPlan').checked = true;
